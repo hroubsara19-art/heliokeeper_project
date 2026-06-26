@@ -1,0 +1,752 @@
+{% load i18n static %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_CODE == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelioKeeper — Protecting Solar Energy Production</title>
+    <meta name="description" content="HelioKeeper preserves solar energy production through smarter strategies and technology. Every Watt Matters.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --radius: 0.625rem;
+            --background: #ffffff;
+            --foreground: #000000;
+            --card: #ffffff;
+            --card-foreground: #000000;
+            --popover: #ffffff;
+            --popover-foreground: #000000;
+            --primary: #D4AF37;
+            --primary-foreground: #000000;
+            --secondary: #ffffff;
+            --secondary-foreground: #000000;
+            --muted: #ffffff;
+            --muted-foreground: #333333;
+            --accent: #FFD700;
+            --accent-foreground: #000000;
+            --destructive: #000000;
+            --destructive-foreground: #ffffff;
+            --border: #000000;
+            --input: #000000;
+            --ring: #D4AF37;
+            --sidebar: #ffffff;
+            --sidebar-foreground: #000000;
+            --sidebar-primary: #D4AF37;
+            --sidebar-primary-foreground: #000000;
+            --sidebar-accent: #ffffff;
+            --sidebar-accent-foreground: #000000;
+            --sidebar-border: #000000;
+            --sidebar-ring: #D4AF37;
+            --gradient-sunset: linear-gradient(135deg, #FFD700 0%, #D4AF37 45%, #B8860B 100%);
+            --gradient-sky: linear-gradient(180deg, #000000 0%, #D4AF37 60%, #FFD700 100%);
+            --gradient-warm: linear-gradient(135deg, #ffffff, #ffffff);
+            --shadow-warm: 0 20px 50px -20px rgba(212, 175, 55, 0.3);
+            --shadow-soft: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            border-color: var(--border);
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            background-color: var(--background);
+            color: var(--foreground);
+            font-family: 'Inter', 'Tajawal', sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                font-size: 16px;
+            }
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Outfit', 'Tajawal', sans-serif;
+            letter-spacing: -0.02em;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        [dir="rtl"] body, [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 {
+            font-family: 'Tajawal', 'Cairo', sans-serif;
+        }
+
+        .page-background {
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        @media (max-width: 640px) {
+            .page-background {
+                background-attachment: scroll;
+            }
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            padding: 0;
+            height: 64px;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .navbar .container {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: var(--foreground);
+            font-family: 'Outfit', 'Tajawal', sans-serif;
+            font-weight: 700;
+            font-size: 1.125rem;
+            letter-spacing: -0.02em;
+        }
+
+        .navbar-brand-icon {
+            display: inline-flex;
+            height: 36px;
+            width: 36px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--gradient-sunset);
+            box-shadow: var(--shadow-warm);
+        }
+
+        .navbar-brand-icon i {
+            color: white;
+            font-size: 14px;
+        }
+
+        .navbar-nav {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-link {
+            padding: 8px 12px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: rgba(0, 0, 0, 0.75);
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--foreground);
+            background: var(--background);
+        }
+
+        .nav-link.active {
+            color: var(--primary);
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        .lang-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 12px;
+            border-radius: 6px;
+            background: var(--secondary);
+            color: var(--secondary-foreground);
+            border: 1px solid var(--border);
+            font-size: 0.875rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-decoration: none;
+        }
+
+        .lang-btn:hover {
+            background: var(--accent);
+            color: var(--accent-foreground);
+        }
+
+        .navbar-toggler {
+            display: none;
+            background: none;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+        }
+
+        .navbar-toggler i {
+            color: var(--foreground);
+            font-size: 20px;
+        }
+
+        @media (max-width: 1024px) {
+            .navbar-nav {
+                display: none;
+            }
+            .navbar-toggler {
+                display: block;
+            }
+            .navbar-nav.mobile-open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background: var(--background);
+                padding: 16px;
+                border-top: 1px solid var(--border);
+                gap: 8px;
+                box-shadow: var(--shadow-soft);
+            }
+            .navbar-nav.mobile-open .nav-link {
+                padding: 12px 16px;
+                font-size: 1rem;
+            }
+            .navbar-nav.mobile-open .nav-item {
+                width: 100%;
+            }
+            .navbar-nav.mobile-open .lang-btn {
+                width: 100%;
+                justify-content: center;
+                margin-top: 8px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .navbar-brand {
+                font-size: 1rem;
+            }
+            .navbar-brand-icon {
+                height: 32px;
+                width: 32px;
+            }
+            .navbar-brand-icon i {
+                font-size: 12px;
+            }
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 96px 16px;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.3));
+            color: white;
+            text-align: center;
+            min-height: 88vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        @media (min-width: 640px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero-title {
+                font-size: 3.75rem;
+            }
+        }
+
+        .hero-subtitle {
+            font-size: 1.125rem;
+            margin-bottom: 32px;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        /* Buttons */
+        .btn-primary-custom {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 9999px;
+            background: var(--gradient-sunset);
+            color: white;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: var(--shadow-warm);
+            transition: transform 0.2s;
+        }
+
+        .btn-primary-custom:hover {
+            transform: scale(1.02);
+        }
+
+        .btn-secondary-custom {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary-custom:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Content Sections */
+        .content-section {
+            padding: 60px 16px;
+            background-color: rgba(255, 255, 255, 0.95);
+            margin: 30px 0;
+            border-radius: 16px;
+        }
+
+        @media (max-width: 640px) {
+            .content-section {
+                padding: 40px 16px;
+                margin: 16px 0;
+                border-radius: 12px;
+            }
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--foreground);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        @media (max-width: 640px) {
+            .section-title {
+                font-size: 1.5rem;
+                margin-bottom: 20px;
+            }
+        }
+
+        @media (min-width: 640px) {
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Cards */
+        .card-custom {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s;
+            height: 100%;
+        }
+
+        @media (max-width: 640px) {
+            .card-custom {
+                padding: 20px;
+                border-radius: 12px;
+            }
+        }
+
+        .card-custom:hover {
+            box-shadow: var(--shadow-warm);
+        }
+
+        .card-icon {
+            height: 48px;
+            width: 48px;
+            border-radius: 12px;
+            background: var(--gradient-sunset);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-warm);
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 640px) {
+            .card-icon {
+                height: 40px;
+                width: 40px;
+            }
+            .card-icon i {
+                font-size: 20px;
+            }
+        }
+
+        .card-icon i {
+            color: white;
+            font-size: 24px;
+        }
+
+        /* Concept Map */
+        .concept-map {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 30px 0;
+        }
+
+        @media (max-width: 640px) {
+            .concept-map {
+                gap: 6px;
+                margin: 20px 0;
+            }
+        }
+
+        .concept-item {
+            padding: 14px 20px;
+            border-radius: 9999px;
+            font-weight: 500;
+            font-size: 0.875rem;
+            border: 1px solid;
+        }
+
+        @media (max-width: 640px) {
+            .concept-item {
+                padding: 10px 16px;
+                font-size: 0.75rem;
+            }
+        }
+
+        .concept-item.warn {
+            background: rgba(0, 0, 0, 0.1);
+            color: var(--destructive);
+            border-color: rgba(0, 0, 0, 0.2);
+        }
+
+        .concept-item.primary {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--primary);
+            border-color: rgba(212, 175, 55, 0.2);
+        }
+
+        .concept-arrow {
+            font-size: 1.5rem;
+            color: var(--muted-foreground);
+            font-weight: 700;
+        }
+
+        @media (max-width: 640px) {
+            .concept-arrow {
+                font-size: 1.25rem;
+            }
+        }
+
+        [dir="rtl"] .concept-arrow {
+            transform: scaleX(-1);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--secondary);
+            color: var(--foreground);
+            padding: 40px 16px;
+            margin-top: 64px;
+            border-top: 1px solid var(--border);
+        }
+
+        @media (max-width: 640px) {
+            footer {
+                padding: 32px 16px;
+                margin-top: 40px;
+            }
+        }
+
+        footer .container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        footer h4 {
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            font-size: 0.875rem;
+            color: var(--muted-foreground);
+            margin: 4px 0;
+        }
+
+        .social-link {
+            color: var(--foreground);
+            font-size: 1.25rem;
+            margin: 0 8px;
+            transition: color 0.2s;
+        }
+
+        .social-link:hover {
+            color: var(--primary);
+        }
+
+        footer hr {
+            border-color: var(--border);
+            margin: 32px 0;
+        }
+
+        footer .copyright {
+            font-size: 0.75rem;
+            color: var(--muted-foreground);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* Grid */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        @media (min-width: 768px) {
+            .grid-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        @media (min-width: 768px) {
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        @media (min-width: 640px) {
+            .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        /* Form */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 6px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid var(--input);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            background: var(--background);
+            color: var(--foreground);
+            outline: none;
+            transition: all 0.15s;
+        }
+
+        .form-control:focus {
+            border-color: var(--ring);
+            box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.25);
+        }
+
+        textarea.form-control {
+            resize: none;
+        }
+
+        /* Messages */
+        .alert {
+            padding: 12px 16px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 0.875rem;
+        }
+
+        .alert-success {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--primary);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+    </style>
+    {% block extra_css %}{% endblock %}
+</head>
+<body class="page-background" data-bg="{% if background_image %}{{ background_image }}{% else %}{% static 'images/default-bg.jpg' %}{% endif %}">
+    <nav class="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="{% url 'home' %}">
+                <span class="navbar-brand-icon">
+                    <i class="fas fa-sun"></i>
+                </span>
+                HelioKeeper
+            </a>
+            <button class="navbar-toggler" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="navbar-nav" id="navbarNav">
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'home' %}">{% trans "Home" %}</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'about' %}">{% trans "About Us" %}</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'technology' %}">{% trans "Technology" %}</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'services' %}">{% trans "Services" %}</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'projects' %}">{% trans "Projects" %}</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'knowledge' %}">{% trans "Knowledge Center" %}</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'contact' %}">{% trans "Contact" %}</a>
+                </li>
+                <li class="nav-item">
+                    <form action="{% url 'set_language' %}" method="post" style="display: inline;">
+                        {% csrf_token %}
+                        <input type="hidden" name="next" value="{{ request.path }}">
+                        <input type="hidden" name="language" value="{% if LANGUAGE_CODE == 'en' %}ar{% else %}en{% endif %}">
+                        <button type="submit" class="lang-btn">
+                            <i class="fas fa-language"></i>
+                            {% if LANGUAGE_CODE == 'en' %}العربية{% else %}English{% endif %}
+                        </button>
+                    </form>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="grid-3">
+                <div>
+                    <div class="navbar-brand" style="margin-bottom: 12px;">
+                        <span class="navbar-brand-icon" style="height: 32px; width: 32px;">
+                            <i class="fas fa-sun" style="font-size: 12px;"></i>
+                        </span>
+                        HelioKeeper
+                    </div>
+                    <p>{% trans "Every Watt Matters" %}</p>
+                </div>
+                <div>
+                    <h4>{% trans "Contact Information" %}</h4>
+                    <p><i class="fas fa-envelope"></i> info@heliokeeper.com</p>
+                    <p><i class="fas fa-phone"></i> +970-XXX-XXXX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Hebron - Kharas - Safryah St.</p>
+                </div>
+                <div>
+                    <h4>{% trans "Follow Us" %}</h4>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center copyright">
+                <p>&copy; {% now "Y" %} HelioKeeper. {% trans "All rights reserved." %}</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const body = document.querySelector('.page-background');
+            const bgUrl = body.getAttribute('data-bg');
+            if (bgUrl) {
+                body.style.backgroundImage = `url('${bgUrl}')`;
+            }
+        });
+
+        function toggleMobileMenu() {
+            const nav = document.getElementById('navbarNav');
+            nav.classList.toggle('mobile-open');
+        }
+    </script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

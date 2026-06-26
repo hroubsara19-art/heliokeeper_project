@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section style="background: var(--gradient-warm); padding: 80px 16px;">
+    <div class="container">
+        <span style="font-size: 0.875rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">{% trans "Contact" %}</span>
+        <h1 style="font-size: 2.5rem; font-weight: 700; margin-top: 8px;">{% trans "Direct Contact Form" %}</h1>
+    </div>
+</section>
+
+<!-- Contact Form Section -->
+<section class="content-section">
+    <div class="container">
+        <div class="grid-2" style="gap: 40px;">
+            <form method="post" class="card-custom" style="padding: 32px;">
+                {% csrf_token %}
+                {% if messages %}
+                    {% for message in messages %}
+                    <div class="alert alert-success">
+                        {{ message }}
+                    </div>
+                    {% endfor %}
+                {% endif %}
+                
+                <div class="form-group">
+                    <label class="form-label">{% trans "Name" %} <span style="color: var(--primary);">*</span></label>
+                    <input type="text" class="form-control" name="name" required maxlength="100">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">{% trans "Organization" %}</label>
+                    <select class="form-control" name="organization">
+                        <option value="">{% trans "Select organization type" %}</option>
+                        <option value="house">{% trans "House" %}</option>
+                        <option value="residential_building">{% trans "Residential Building" %}</option>
+                        <option value="company">{% trans "Company" %}</option>
+                        <option value="factory">{% trans "Factory" %}</option>
+                        <option value="solar_power_plant">{% trans "Solar Power Plant" %}</option>
+                        <option value="other">{% trans "Other" %}</option>
+                    </select>
+                </div>
+                
+                <div class="grid-2" style="gap: 16px;">
+                    <div class="form-group">
+                        <label class="form-label">{% trans "Location" %}</label>
+                        <input type="text" class="form-control" name="location" maxlength="120">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">{% trans "Phone" %}</label>
+                        <input type="tel" class="form-control" name="phone" maxlength="30">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">{% trans "Email" %} <span style="color: var(--primary);">*</span></label>
+                    <input type="email" class="form-control" name="email" required maxlength="255">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">{% trans "Message" %} <span style="color: var(--primary);">*</span></label>
+                    <textarea class="form-control" name="message" rows="5" required maxlength="1000"></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary-custom" style="width: 100%; justify-content: center;">
+                    <i class="fas fa-paper-plane"></i> {% trans "Send Message" %}
+                </button>
+            </form>
+            
+            <div style="display: flex; flex-direction: column; gap: 24px;">
+                <div class="card-custom" style="padding: 24px;">
+                    <h3 style="font-weight: 700; margin-bottom: 16px;">{% trans "Contact Information" %}</h3>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px;">
+                        <li style="display: flex; align-items: start; gap: 12px;">
+                            <i class="fas fa-envelope" style="color: var(--primary); margin-top: 4px;"></i>
+                            <div>
+                                <div style="font-size: 0.875rem; color: var(--muted-foreground);">{% trans "Company Email" %}</div>
+                                <div>info@heliokeeper.com</div>
+                            </div>
+                        </li>
+                        <li style="display: flex; align-items: start; gap: 12px;">
+                            <i class="fas fa-phone" style="color: var(--primary); margin-top: 4px;"></i>
+                            <div>
+                                <div style="font-size: 0.875rem; color: var(--muted-foreground);">{% trans "Company Phone" %}</div>
+                                <div dir="ltr">+970 000 000 000</div>
+                            </div>
+                        </li>
+                        <li style="display: flex; align-items: start; gap: 12px;">
+                            <i class="fas fa-map-marker-alt" style="color: var(--primary); margin-top: 4px;"></i>
+                            <div>
+                                <div style="font-size: 0.875rem; color: var(--muted-foreground);">{% trans "Company Address" %}</div>
+                                <div>{% trans "Hebron - Kharas - Safryah St." %}</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="card-custom" style="padding: 24px; background: var(--gradient-sunset); color: white;">
+                    <h3 style="font-weight: 700; margin-bottom: 16px;">{% trans "Follow Us" %}</h3>
+                    <div style="display: flex; gap: 12px;">
+                        <a href="#" class="social-link" style="display: inline-flex; height: 40px; width: 40px; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255, 255, 255, 0.15); transition: background 0.2s;">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" style="display: inline-flex; height: 40px; width: 40px; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255, 255, 255, 0.15); transition: background 0.2s;">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link" style="display: inline-flex; height: 40px; width: 40px; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255, 255, 255, 0.15); transition: background 0.2s;">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" style="display: inline-flex; height: 40px; width: 40px; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255, 255, 255, 0.15); transition: background 0.2s;">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

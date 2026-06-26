@@ -1,0 +1,652 @@
+# English translations for HelioKeeper project
+# This file is distributed under the same license as the HelioKeeper project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HelioKeeper\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: templates/base.html
+msgid "Home"
+msgstr "Home"
+
+#: templates/base.html
+msgid "About Us"
+msgstr "About Us"
+
+#: templates/base.html
+msgid "Technology"
+msgstr "Technology"
+
+#: templates/base.html
+msgid "Services"
+msgstr "Services"
+
+#: templates/base.html
+msgid "Projects"
+msgstr "Projects"
+
+#: templates/base.html
+msgid "Knowledge Center"
+msgstr "Knowledge Center"
+
+#: templates/base.html
+msgid "Contact"
+msgstr "Contact"
+
+#: templates/base.html
+msgid "Contact Information"
+msgstr "Contact Information"
+
+#: templates/base.html
+msgid "Follow Us"
+msgstr "Follow Us"
+
+#: templates/base.html
+msgid "Every Watt Matters"
+msgstr "Every Watt Matters"
+
+#: templates/home.html
+msgid "Protecting Solar Energy Production Through Smarter Strategies"
+msgstr "Protecting Solar Energy Production Through Smarter Strategies"
+
+#: templates/home.html
+msgid "Every Watt Matters."
+msgstr "Every Watt Matters."
+
+#: templates/home.html
+msgid "Contact Us"
+msgstr "Contact Us"
+
+#: templates/home.html
+msgid "Company Introduction Video"
+msgstr "Company Introduction Video"
+
+#: templates/home.html
+msgid "Challenge Origin"
+msgstr "Challenge Origin"
+
+#: templates/home.html
+msgid "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance. Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
+msgstr "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance. Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
+
+#: templates/home.html
+msgid "Dust & Dirt"
+msgstr "Dust & Dirt"
+
+#: templates/home.html
+msgid "Performance Loss"
+msgstr "Performance Loss"
+
+#: templates/home.html
+msgid "Reduced Energy Production"
+msgstr "Reduced Energy Production"
+
+#: templates/home.html
+msgid "Lower Return on Investment"
+msgstr "Lower Return on Investment"
+
+#: templates/home.html
+msgid "HelioKeeper Approach"
+msgstr "HelioKeeper Approach"
+
+#: templates/home.html
+msgid "At HelioKeeper, we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance."
+msgstr "At HelioKeeper, we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance."
+
+#: templates/home.html
+msgid "Analysis"
+msgstr "Analysis"
+
+#: templates/home.html
+msgid "Care"
+msgstr "Care"
+
+#: templates/home.html
+msgid "Monitoring"
+msgstr "Monitoring"
+
+#: templates/home.html
+msgid "Preservation"
+msgstr "Preservation"
+
+#: templates/home.html
+msgid "Maximum Energy"
+msgstr "Maximum Energy"
+
+#: templates/home.html
+msgid "Our Services"
+msgstr "Our Services"
+
+#: templates/home.html
+msgid "Assessment"
+msgstr "Assessment"
+
+#: templates/home.html
+msgid "Evaluate system condition and performance"
+msgstr "Evaluate system condition and performance"
+
+#: templates/home.html
+msgid "Solutions"
+msgstr "Solutions"
+
+#: templates/home.html
+msgid "Customized care technology solutions"
+msgstr "Customized care technology solutions"
+
+#: templates/home.html
+msgid "Installation"
+msgstr "Installation"
+
+#: templates/home.html
+msgid "Professional installation services"
+msgstr "Professional installation services"
+
+#: templates/home.html
+msgid "Maintenance"
+msgstr "Maintenance"
+
+#: templates/home.html
+msgid "Regular maintenance and care"
+msgstr "Regular maintenance and care"
+
+#: templates/home.html
+msgid "Upgrades"
+msgstr "Upgrades"
+
+#: templates/home.html
+msgid "System upgrades and optimization"
+msgstr "System upgrades and optimization"
+
+#: templates/home.html
+msgid "View Our Services"
+msgstr "View Our Services"
+
+#: templates/home.html
+msgid "Explore Our Technology"
+msgstr "Explore Our Technology"
+
+#: templates/home.html
+msgid "Why HelioKeeper?"
+msgstr "Why HelioKeeper?"
+
+#: templates/home.html
+msgid "Performance"
+msgstr "Performance"
+
+#: templates/home.html
+msgid "Maximize your solar system's energy output"
+msgstr "Maximize your solar system's energy output"
+
+#: templates/home.html
+msgid "Protection"
+msgstr "Protection"
+
+#: templates/home.html
+msgid "Protect your investment from environmental damage"
+msgstr "Protect your investment from environmental damage"
+
+#: templates/home.html
+msgid "Reliability"
+msgstr "Reliability"
+
+#: templates/home.html
+msgid "Consistent and dependable care solutions"
+msgstr "Consistent and dependable care solutions"
+
+#: templates/home.html
+msgid "Innovation"
+msgstr "Innovation"
+
+#: templates/home.html
+msgid "Cutting-edge technology for solar care"
+msgstr "Cutting-edge technology for solar care"
+
+#: templates/home.html
+msgid "Ready to Protect Your Solar Investment?"
+msgstr "Ready to Protect Your Solar Investment?"
+
+#: templates/about.html
+msgid "About Us"
+msgstr "About Us"
+
+#: templates/about.html
+msgid "Our Story"
+msgstr "Our Story"
+
+#: templates/about.html
+msgid "Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices."
+msgstr "Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices."
+
+#: templates/about.html
+msgid "We observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power."
+msgstr "We observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power."
+
+#: templates/about.html
+msgid "While much of the industry focuses on generating energy, we asked a different question:"
+msgstr "While much of the industry focuses on generating energy, we asked a different question:"
+
+#: templates/about.html
+msgid "How can we protect the energy that is already being produced?"
+msgstr "How can we protect the energy that is already being produced?"
+
+#: templates/about.html
+msgid "That question inspired the creation of HelioKeeper."
+msgstr "That question inspired the creation of HelioKeeper."
+
+#: templates/about.html
+msgid "We are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime."
+msgstr "We are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime."
+
+#: templates/about.html
+msgid "As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance."
+msgstr "As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance."
+
+#: templates/about.html
+msgid "Mission"
+msgstr "Mission"
+
+#: templates/about.html
+msgid "To help renewable energy systems achieve and maintain their highest performance through smart technologies and strategic solutions."
+msgstr "To help renewable energy systems achieve and maintain their highest performance through smart technologies and strategic solutions."
+
+#: templates/about.html
+msgid "Vision"
+msgstr "Vision"
+
+#: templates/about.html
+msgid "To become a leading provider of performance preservation technologies in Palestine, the Middle East, and beyond."
+msgstr "To become a leading provider of performance preservation technologies in Palestine, the Middle East, and beyond."
+
+#: templates/about.html
+msgid "Founders' Message"
+msgstr "Founders' Message"
+
+#: templates/about.html
+msgid "At HelioKeeper, we believe renewable energy systems should perform at their highest potential throughout their entire lifetime."
+msgstr "At HelioKeeper, we believe renewable energy systems should perform at their highest potential throughout their entire lifetime."
+
+#: templates/about.html
+msgid "We founded HelioKeeper after recognizing a challenge in the solar industry, which is energy losses caused by environmental conditions, ineffective care strategies, and the lack of performance-preserving technologies."
+msgstr "We founded HelioKeeper after recognizing a challenge in the solar industry, which is energy losses caused by environmental conditions, ineffective care strategies, and the lack of performance-preserving technologies."
+
+#: templates/about.html
+msgid "Driven by modernity, quality, sustainability, and engineering excellence, we develop technologies that help protect solar energy production, maximize systems performance, and support a more sustainable future."
+msgstr "Driven by modernity, quality, sustainability, and engineering excellence, we develop technologies that help protect solar energy production, maximize systems performance, and support a more sustainable future."
+
+#: templates/about.html
+msgid "Our mission is simple: to ensure every solar installation delivers its full potential."
+msgstr "Our mission is simple: to ensure every solar installation delivers its full potential."
+
+#: templates/technology.html
+msgid "Technology"
+msgstr "Technology"
+
+#: templates/technology.html
+msgid "Technology-Driven Performance Preservation"
+msgstr "Technology-Driven Performance Preservation"
+
+#: templates/technology.html
+msgid "Why Does Technology Matter?"
+msgstr "Why Does Technology Matter?"
+
+#: templates/technology.html
+msgid "As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At HelioKeeper, we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization."
+msgstr "As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At HelioKeeper, we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization."
+
+#: templates/technology.html
+msgid "HydroSwip Technology"
+msgstr "HydroSwip Technology"
+
+#: templates/technology.html
+msgid "Description"
+msgstr "Description"
+
+#: templates/technology.html
+msgid "The HydroSwip System is HelioKeeper's first technology, designed to address one of the most common causes of solar performance loss: dust and dirt accumulation."
+msgstr "The HydroSwip System is HelioKeeper's first technology, designed to address one of the most common causes of solar performance loss: dust and dirt accumulation."
+
+#: templates/technology.html
+msgid "The system uses a network of pumps, pipes, and nozzles to distribute water across solar panels, providing effective and rapid cleaning. HydroSwip supports maintaining high energy production long-term."
+msgstr "The system uses a network of pumps, pipes, and nozzles to distribute water across solar panels, providing effective and rapid cleaning. HydroSwip supports maintaining high energy production long-term."
+
+#: templates/technology.html
+msgid "Built with flexibility in mind, HydroSwip can be customized to meet the requirements of different solar installations, from residential systems to large-scale solar plants."
+msgstr "Built with flexibility in mind, HydroSwip can be customized to meet the requirements of different solar installations, from residential systems to large-scale solar plants."
+
+#: templates/technology.html
+msgid "Benefits"
+msgstr "Benefits"
+
+#: templates/technology.html
+msgid "Customized technology solutions"
+msgstr "Customized technology solutions"
+
+#: templates/technology.html
+msgid "Consistent and smart care"
+msgstr "Consistent and smart care"
+
+#: templates/technology.html
+msgid "Reduced labor dependency"
+msgstr "Reduced labor dependency"
+
+#: templates/technology.html
+msgid "Maintain high energy performance"
+msgstr "Maintain high energy performance"
+
+#: templates/technology.html
+msgid "Scalable technology"
+msgstr "Scalable technology"
+
+#: templates/technology.html
+msgid "Technology Roadmap"
+msgstr "Technology Roadmap"
+
+#: templates/technology.html
+msgid "Soiling Analytics"
+msgstr "Soiling Analytics"
+
+#: templates/technology.html
+msgid "System Installation"
+msgstr "System Installation"
+
+#: templates/technology.html
+msgid "Smart Scheduling"
+msgstr "Smart Scheduling"
+
+#: templates/technology.html
+msgid "Performance Management"
+msgstr "Performance Management"
+
+#: templates/technology.html
+msgid "Continuous Technology Upgrades"
+msgstr "Continuous Technology Upgrades"
+
+#: templates/technology.html
+msgid "Interested in Our Technology?"
+msgstr "Interested in Our Technology?"
+
+#: templates/services.html
+msgid "Comprehensive Solar Care Solutions"
+msgstr "Comprehensive Solar Care Solutions"
+
+#: templates/services.html
+msgid "I. Solar Performance Assessment"
+msgstr "I. Solar Performance Assessment"
+
+#: templates/services.html
+msgid "Evaluate system condition"
+msgstr "Evaluate system condition"
+
+#: templates/services.html
+msgid "Analyze performance indicators"
+msgstr "Analyze performance indicators"
+
+#: templates/services.html
+msgid "Assess needed care"
+msgstr "Assess needed care"
+
+#: templates/services.html
+msgid "II. Installation & Maintenance Services"
+msgstr "II. Installation & Maintenance Services"
+
+#: templates/services.html
+msgid "Installation of our care techs"
+msgstr "Installation of our care techs"
+
+#: templates/services.html
+msgid "Perform their maintenance"
+msgstr "Perform their maintenance"
+
+#: templates/services.html
+msgid "Run a systems diagnostic"
+msgstr "Run a systems diagnostic"
+
+#: templates/services.html
+msgid "Create care schedules"
+msgstr "Create care schedules"
+
+#: templates/services.html
+msgid "III. Upgrades & Optimization"
+msgstr "III. Upgrades & Optimization"
+
+#: templates/services.html
+msgid "Improve our systems by upgrading installed tech"
+msgstr "Improve our systems by upgrading installed tech"
+
+#: templates/services.html
+msgid "IV. Consulting"
+msgstr "IV. Consulting"
+
+#: templates/services.html
+msgid "Provide advice to reduce losses"
+msgstr "Provide advice to reduce losses"
+
+#: templates/services.html
+msgid "Plan care strategies"
+msgstr "Plan care strategies"
+
+#: templates/services.html
+msgid "Ready to Optimize Your Solar System?"
+msgstr "Ready to Optimize Your Solar System?"
+
+#: templates/projects.html
+msgid "Our Journey to Peak Performance"
+msgstr "Our Journey to Peak Performance"
+
+#: templates/projects.html
+msgid "Our Projects"
+msgstr "Our Projects"
+
+#: templates/projects.html
+msgid "We are posting our done and ongoing projects here. Follow our journey as we help renewable energy systems achieve peak performance."
+msgstr "We are posting our done and ongoing projects here. Follow our journey as we help renewable energy systems achieve peak performance."
+
+#: templates/projects.html
+msgid "Overview"
+msgstr "Overview"
+
+#: templates/projects.html
+msgid "Installed System Info"
+msgstr "Installed System Info"
+
+#: templates/projects.html
+msgid "Ongoing"
+msgstr "Ongoing"
+
+#: templates/projects.html
+msgid "Completed"
+msgstr "Completed"
+
+#: templates/projects.html
+msgid "No projects available yet. Stay tuned for updates!"
+msgstr "No projects available yet. Stay tuned for updates!"
+
+#: templates/projects.html
+msgid "Want to Work With Us?"
+msgstr "Want to Work With Us?"
+
+#: templates/contact.html
+msgid "Get In Touch With Us"
+msgstr "Get In Touch With Us"
+
+#: templates/contact.html
+msgid "Direct Contact Form"
+msgstr "Direct Contact Form"
+
+#: templates/contact.html
+msgid "Thank you for contacting us! We will get back to you soon."
+msgstr "Thank you for contacting us! We will get back to you soon."
+
+#: templates/contact.html
+msgid "Name"
+msgstr "Name"
+
+#: templates/contact.html
+msgid "Organization"
+msgstr "Organization"
+
+#: templates/contact.html
+msgid "Select organization type"
+msgstr "Select organization type"
+
+#: templates/contact.html
+msgid "House"
+msgstr "House"
+
+#: templates/contact.html
+msgid "Residential Building"
+msgstr "Residential Building"
+
+#: templates/contact.html
+msgid "Company"
+msgstr "Company"
+
+#: templates/contact.html
+msgid "Factory"
+msgstr "Factory"
+
+#: templates/contact.html
+msgid "Solar Power Plant"
+msgstr "Solar Power Plant"
+
+#: templates/contact.html
+msgid "Other"
+msgstr "Other"
+
+#: templates/contact.html
+msgid "Location"
+msgstr "Location"
+
+#: templates/contact.html
+msgid "Email"
+msgstr "Email"
+
+#: templates/contact.html
+msgid "Phone"
+msgstr "Phone"
+
+#: templates/contact.html
+msgid "Message"
+msgstr "Message"
+
+#: templates/contact.html
+msgid "Send Message"
+msgstr "Send Message"
+
+#: templates/contact.html
+msgid "Address"
+msgstr "Address"
+
+#: templates/contact.html
+msgid "Hebron - Kharas - Safryah St."
+msgstr "Hebron - Kharas - Safryah St."
+
+#: templates/knowledge.html
+msgid "News, Articles, and Educational Content"
+msgstr "News, Articles, and Educational Content"
+
+#: templates/knowledge.html
+msgid "Latest Updates"
+msgstr "Latest Updates"
+
+#: templates/knowledge.html
+msgid "News & Updates"
+msgstr "News & Updates"
+
+#: templates/knowledge.html
+msgid "Article"
+msgstr "Article"
+
+#: templates/knowledge.html
+msgid "Research Summary"
+msgstr "Research Summary"
+
+#: templates/knowledge.html
+msgid "Educational Content"
+msgstr "Educational Content"
+
+#: templates/knowledge.html
+msgid "No articles available yet. Stay tuned for updates!"
+msgstr "No articles available yet. Stay tuned for updates!"
+
+#: templates/knowledge.html
+msgid "Browse by Category"
+msgstr "Browse by Category"
+
+#: templates/knowledge.html
+msgid "Latest news and company updates"
+msgstr "Latest news and company updates"
+
+#: templates/knowledge.html
+msgid "In-depth articles on solar energy"
+msgstr "In-depth articles on solar energy"
+
+#: templates/knowledge.html
+msgid "Research findings and insights"
+msgstr "Research findings and insights"
+
+#: templates/knowledge.html
+msgid "Learn about solar energy systems"
+msgstr "Learn about solar energy systems"
+
+#: templates/knowledge.html
+msgid "Have Questions?"
+msgstr "Have Questions?"
+
+#: website/models.py
+msgid "Title"
+msgstr "Title"
+
+#: website/models.py
+msgid "Overview"
+msgstr "Overview"
+
+#: website/models.py
+msgid "Installed System Info"
+msgstr "Installed System Info"
+
+#: website/models.py
+msgid "Image"
+msgstr "Image"
+
+#: website/models.py
+msgid "Is Ongoing"
+msgstr "Is Ongoing"
+
+#: website/models.py
+msgid "Created At"
+msgstr "Created At"
+
+#: website/models.py
+msgid "Project"
+msgstr "Project"
+
+#: website/models.py
+msgid "Projects"
+msgstr "Projects"
+
+#: website/models.py
+msgid "Category"
+msgstr "Category"
+
+#: website/models.py
+msgid "Content"
+msgstr "Content"
+
+#: website/models.py
+msgid "Knowledge Article"
+msgstr "Knowledge Article"
+
+#: website/models.py
+msgid "Knowledge Articles"
+msgstr "Knowledge Articles"

@@ -1,0 +1,652 @@
+# Arabic translations for HelioKeeper project
+# This file is distributed under the same license as the HelioKeeper project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HelioKeeper\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: templates/base.html
+msgid "Home"
+msgstr "الرئيسية"
+
+#: templates/base.html
+msgid "About Us"
+msgstr "من نحن"
+
+#: templates/base.html
+msgid "Technology"
+msgstr "التكنولوجيا"
+
+#: templates/base.html
+msgid "Services"
+msgstr "الخدمات"
+
+#: templates/base.html
+msgid "Projects"
+msgstr "المشاريع"
+
+#: templates/base.html
+msgid "Knowledge Center"
+msgstr "مركز المعرفة"
+
+#: templates/base.html
+msgid "Contact"
+msgstr "اتصل بنا"
+
+#: templates/base.html
+msgid "Contact Information"
+msgstr "معلومات الاتصال"
+
+#: templates/base.html
+msgid "Follow Us"
+msgstr "تابعنا"
+
+#: templates/base.html
+msgid "Every Watt Matters"
+msgstr "كل واط مهم"
+
+#: templates/home.html
+msgid "Protecting Solar Energy Production Through Smarter Strategies"
+msgstr "حماية إنتاج الطاقة الشمسية من خلال استراتيجيات أكثر ذكاءً"
+
+#: templates/home.html
+msgid "Every Watt Matters."
+msgstr "كل واط مهم."
+
+#: templates/home.html
+msgid "Contact Us"
+msgstr "اتصل بنا"
+
+#: templates/home.html
+msgid "Company Introduction Video"
+msgstr "فيديو تعريفي عن الشركة"
+
+#: templates/home.html
+msgid "Challenge Origin"
+msgstr "أصل التحدي"
+
+#: templates/home.html
+msgid "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance. Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
+msgstr "أنظمة الطاقة الشمسية معرضة باستمرار للظروف البيئية، مثل الغبار والأوساخ التي يمكن أن تقلل تدريجياً من أدائها. بمرور الوقت، تتراكم هذه الآثار، ودمجها مع ممارسات الرعاية غير الفعالة يمكن أن يؤدي إلى خسائر كبيرة في الطاقة تتراوح بين 20 و 40% من إنتاج الطاقة السنوي."
+
+#: templates/home.html
+msgid "Dust & Dirt"
+msgstr "الغبار والأوساخ"
+
+#: templates/home.html
+msgid "Performance Loss"
+msgstr "فقدان الأداء"
+
+#: templates/home.html
+msgid "Reduced Energy Production"
+msgstr "انخفاض إنتاج الطاقة"
+
+#: templates/home.html
+msgid "Lower Return on Investment"
+msgstr "انخفاض العائد على الاستثمار"
+
+#: templates/home.html
+msgid "HelioKeeper Approach"
+msgstr "نهج HelioKeeper"
+
+#: templates/home.html
+msgid "At HelioKeeper, we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance."
+msgstr "في HelioKeeper، نركز على الحفاظ على إنتاج الطاقة الشمسية من خلال تقنيات أكثر ذكاءً، مما يساعد الأنظمة على العمل دائماً بأداء قصوى."
+
+#: templates/home.html
+msgid "Analysis"
+msgstr "التحليل"
+
+#: templates/home.html
+msgid "Care"
+msgstr "الرعاية"
+
+#: templates/home.html
+msgid "Monitoring"
+msgstr "المراقبة"
+
+#: templates/home.html
+msgid "Preservation"
+msgstr "الحفاظ"
+
+#: templates/home.html
+msgid "Maximum Energy"
+msgstr "الطاقة القصوى"
+
+#: templates/home.html
+msgid "Our Services"
+msgstr "خدماتنا"
+
+#: templates/home.html
+msgid "Assessment"
+msgstr "التقييم"
+
+#: templates/home.html
+msgid "Evaluate system condition and performance"
+msgstr "تقييم حالة النظام وأدائه"
+
+#: templates/home.html
+msgid "Solutions"
+msgstr "الحلول"
+
+#: templates/home.html
+msgid "Customized care technology solutions"
+msgstr "حلول تقنية للرعاية مخصصة"
+
+#: templates/home.html
+msgid "Installation"
+msgstr "التركيب"
+
+#: templates/home.html
+msgid "Professional installation services"
+msgstr "خدمات التركيب الاحترافية"
+
+#: templates/home.html
+msgid "Maintenance"
+msgstr "الصيانة"
+
+#: templates/home.html
+msgid "Regular maintenance and care"
+msgstr "الصيانة والرعاية المنتظمة"
+
+#: templates/home.html
+msgid "Upgrades"
+msgstr "الترقيات"
+
+#: templates/home.html
+msgid "System upgrades and optimization"
+msgstr "ترقيات وتحسين النظام"
+
+#: templates/home.html
+msgid "View Our Services"
+msgstr "عرض خدماتنا"
+
+#: templates/home.html
+msgid "Explore Our Technology"
+msgstr "استكشاف تكنولوجيتنا"
+
+#: templates/home.html
+msgid "Why HelioKeeper?"
+msgstr "لماذا HelioKeeper؟"
+
+#: templates/home.html
+msgid "Performance"
+msgstr "الأداء"
+
+#: templates/home.html
+msgid "Maximize your solar system's energy output"
+msgstr "زيادة إنتاج الطاقة لنظامك الشمسي إلى أقصى حد"
+
+#: templates/home.html
+msgid "Protection"
+msgstr "الحماية"
+
+#: templates/home.html
+msgid "Protect your investment from environmental damage"
+msgstr "حماية استثمارك من الأضرار البيئية"
+
+#: templates/home.html
+msgid "Reliability"
+msgstr "الموثوقية"
+
+#: templates/home.html
+msgid "Consistent and dependable care solutions"
+msgstr "حلول رعاية متسقة وموثوقة"
+
+#: templates/home.html
+msgid "Innovation"
+msgstr "الابتكار"
+
+#: templates/home.html
+msgid "Cutting-edge technology for solar care"
+msgstr "تكنولوجيا متطورة لرعاية الطاقة الشمسية"
+
+#: templates/home.html
+msgid "Ready to Protect Your Solar Investment?"
+msgstr "هل أنت مستعد لحماية استثمارك الشمسي؟"
+
+#: templates/about.html
+msgid "About Us"
+msgstr "من نحن"
+
+#: templates/about.html
+msgid "Our Story"
+msgstr "قصتنا"
+
+#: templates/about.html
+msgid "Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices."
+msgstr "حولت الطاقة الشمسية طريقة توليدنا للكهرباء. العديد من المنازل والشركات والمجتمعات بأكملها تعمل الآن بالطاقة الشمسية. ومع ذلك، مع استمرار نمو التركيبات الشمسية، لا تزال بعض التحديات تزعجها، أحدها هو الفقدان التدريجي للأداء الناتج عن التلوث وممارسات الرعاية غير الفعالة."
+
+#: templates/about.html
+msgid "We observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power."
+msgstr "لاحظنا أن العديد من الأنظمة تتلقى رعاية مناسبة خلال سنواتها الأولى، ولكن بمرور الوقت، تصبح عمليات التفتيش أقل تكراراً؛ وتفقد جداول الرعاية فعاليتها وتصبح عشوائية؛ وتتراكم خسائر الطاقة. يمكن أن تؤثر هذه الخسائر بشكل كبير على مالكي الأنظمة والمستثمرين من خلال تقليل الطاقة السنوية بنسبة تتراوح بين 20 و 40%."
+
+#: templates/about.html
+msgid "While much of the industry focuses on generating energy, we asked a different question:"
+msgstr "بينما يركز معظم الصناعة على توليد الطاقة، طرحنا سؤالاً مختلفاً:"
+
+#: templates/about.html
+msgid "How can we protect the energy that is already being produced?"
+msgstr "كيف يمكننا حماية الطاقة التي يتم إنتاجها بالفعل؟"
+
+#: templates/about.html
+msgid "That question inspired the creation of HelioKeeper."
+msgstr "ألهم هذا السؤال إنشاء HelioKeeper."
+
+#: templates/about.html
+msgid "We are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime."
+msgstr "نحن نطور تقنيات وحلول للحفاظ على الأداء تساعد أنظمة الطاقة الشمسية على العمل بأقصى إمكاناتها طوال عمرها الافتراضي."
+
+#: templates/about.html
+msgid "As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance."
+msgstr "بينما نواصل ترقية تقنياتنا، تظل مهمتنا كما هي: حماية إنتاج الطاقة وتعظيم أداء النظام."
+
+#: templates/about.html
+msgid "Mission"
+msgstr "المهمة"
+
+#: templates/about.html
+msgid "To help renewable energy systems achieve and maintain their highest performance through smart technologies and strategic solutions."
+msgstr "مساعدة أنظمة الطاقة المتجددة على تحقيق والحفاظ على أعلى أداء لها من خلال التقنيات الذكية والحلول الاستراتيجية."
+
+#: templates/about.html
+msgid "Vision"
+msgstr "الرؤية"
+
+#: templates/about.html
+msgid "To become a leading provider of performance preservation technologies in Palestine, the Middle East, and beyond."
+msgstr "أن نكون مزوداً رائداً لتقنيات الحفاظ على الأداء في فلسطين والشرق الأوسط وما وراءها."
+
+#: templates/about.html
+msgid "Founders' Message"
+msgstr "رسالة المؤسسين"
+
+#: templates/about.html
+msgid "At HelioKeeper, we believe renewable energy systems should perform at their highest potential throughout their entire lifetime."
+msgstr "في HelioKeeper، نؤمن بأن أنظمة الطاقة المتجددة يجب أن تعمل بأعلى إمكاناتها طوال عمرها بالكامل."
+
+#: templates/about.html
+msgid "We founded HelioKeeper after recognizing a challenge in the solar industry, which is energy losses caused by environmental conditions, ineffective care strategies, and the lack of performance-preserving technologies."
+msgstr "أسسنا HelioKeeper بعد الاعتراف بتحدي في صناعة الطاقة الشمسية، وهو خسائر الطاقة الناتجة عن الظروف البيئية واستراتيجيات الرعاية غير الفعالة ونقص تقنيات الحفاظ على الأداء."
+
+#: templates/about.html
+msgid "Driven by modernity, quality, sustainability, and engineering excellence, we develop technologies that help protect solar energy production, maximize systems performance, and support a more sustainable future."
+msgstr "بدافع من الحداثة والجودة والاستدامة والتميز الهندسي، نطور تقنيات تساعد في حماية إنتاج الطاقة الشمسية وتعظيم أداء الأنظمة ودعم مستقبل أكثر استدامة."
+
+#: templates/about.html
+msgid "Our mission is simple: to ensure every solar installation delivers its full potential."
+msgstr "مهمتنا بسيطة: ضمان أن كل تركيب شمسي يحقق إمكاناته الكاملة."
+
+#: templates/technology.html
+msgid "Technology"
+msgstr "التكنولوجيا"
+
+#: templates/technology.html
+msgid "Technology-Driven Performance Preservation"
+msgstr "الحفاظ على الأداء المدفوع بالتكنولوجيا"
+
+#: templates/technology.html
+msgid "Why Does Technology Matter?"
+msgstr "لماذا التكنولوجيا مهمة؟"
+
+#: templates/technology.html
+msgid "As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At HelioKeeper, we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization."
+msgstr "مع استمرار أنظمة الطاقة الشمسية في النمو من حيث العدد والحجم، تصبح طرق الرعاية التقليدية أقل كفاءة وأقل اتساقاً وأكثر صعوبة في الإدارة. لتعظيم إنتاج الطاقة وتقليل الخسائر التي يمكن تجنبها، تحتاج الصناعة إلى حلول أكثر ذكاءً وموثوقية. في HelioKeeper، نستفيد من التكنولوجيا لمساعدة الأنظمة الشمسية على العمل بأداء قصوى من خلال الرعاية الذكية والحفاظ على الأداء والتحسين المستمر."
+
+#: templates/technology.html
+msgid "HydroSwip Technology"
+msgstr "تكنولوجيا HydroSwip"
+
+#: templates/technology.html
+msgid "Description"
+msgstr "الوصف"
+
+#: templates/technology.html
+msgid "The HydroSwip System is HelioKeeper's first technology, designed to address one of the most common causes of solar performance loss: dust and dirt accumulation."
+msgstr "نظام HydroSwip هو أول تقنية لشركة HelioKeeper، مصمم للتعامل مع أحد أكثر أسباب فقدان الأداء الشمسي شيوعاً: تراكم الغبار والأوساخ."
+
+#: templates/technology.html
+msgid "The system uses a network of pumps, pipes, and nozzles to distribute water across solar panels, providing effective and rapid cleaning. HydroSwip supports maintaining high energy production long-term."
+msgstr "يستخدم النظام شبكة من المضخات والأنابيب والفوهات لتوزيع المياه عبر الألواح الشمسية، مما يوفر تنظيفاً فعالاً وسريعاً. يدعم HydroSwip الحفاظ على إنتاج عالٍ للطاقة على المدى الطويل."
+
+#: templates/technology.html
+msgid "Built with flexibility in mind, HydroSwip can be customized to meet the requirements of different solar installations, from residential systems to large-scale solar plants."
+msgstr "مبني بمرونة في الاعتبار، يمكن تخصيص HydroSwip لتلبية متطلبات التركيبات الشمسية المختلفة، من الأنظمة السكنية إلى محطات الطاقة الشمسية واسعة النطاق."
+
+#: templates/technology.html
+msgid "Benefits"
+msgstr "الفوائد"
+
+#: templates/technology.html
+msgid "Customized technology solutions"
+msgstr "حلول تقنية مخصصة"
+
+#: templates/technology.html
+msgid "Consistent and smart care"
+msgstr "رعاية ذكية ومتسقة"
+
+#: templates/technology.html
+msgid "Reduced labor dependency"
+msgstr "تقليل الاعتماد على العمالة"
+
+#: templates/technology.html
+msgid "Maintain high energy performance"
+msgstr "الحفاظ على أداء عالٍ للطاقة"
+
+#: templates/technology.html
+msgid "Scalable technology"
+msgstr "تكنولوجيا قابلة للتوسع"
+
+#: templates/technology.html
+msgid "Technology Roadmap"
+msgstr "خريطة الطريق التقنية"
+
+#: templates/technology.html
+msgid "Soiling Analytics"
+msgstr "تحليلات التلوث"
+
+#: templates/technology.html
+msgid "System Installation"
+msgstr "تركيب النظام"
+
+#: templates/technology.html
+msgid "Smart Scheduling"
+msgstr "الجدولة الذكية"
+
+#: templates/technology.html
+msgid "Performance Management"
+msgstr "إدارة الأداء"
+
+#: templates/technology.html
+msgid "Continuous Technology Upgrades"
+msgstr "ترقيات تقنية مستمرة"
+
+#: templates/technology.html
+msgid "Interested in Our Technology?"
+msgstr "مهتم بتكنولوجيتنا؟"
+
+#: templates/services.html
+msgid "Comprehensive Solar Care Solutions"
+msgstr "حلول شاملة لرعاية الطاقة الشمسية"
+
+#: templates/services.html
+msgid "I. Solar Performance Assessment"
+msgstr "أولاً: تقييم أداء الطاقة الشمسية"
+
+#: templates/services.html
+msgid "Evaluate system condition"
+msgstr "تقييم حالة النظام"
+
+#: templates/services.html
+msgid "Analyze performance indicators"
+msgstr "تحليل مؤشرات الأداء"
+
+#: templates/services.html
+msgid "Assess needed care"
+msgstr "تقييم الرعاية المطلوبة"
+
+#: templates/services.html
+msgid "II. Installation & Maintenance Services"
+msgstr "ثانياً: خدمات التركيب والصيانة"
+
+#: templates/services.html
+msgid "Installation of our care techs"
+msgstr "تركيب تقنيات الرعاية الخاصة بنا"
+
+#: templates/services.html
+msgid "Perform their maintenance"
+msgstr "أداء صيانتها"
+
+#: templates/services.html
+msgid "Run a systems diagnostic"
+msgstr "تشخيص الأنظمة"
+
+#: templates/services.html
+msgid "Create care schedules"
+msgstr "إنشاء جداول رعاية"
+
+#: templates/services.html
+msgid "III. Upgrades & Optimization"
+msgstr "ثالثاً: الترقيات والتحسين"
+
+#: templates/services.html
+msgid "Improve our systems by upgrading installed tech"
+msgstr "تحسين أنظمتنا عن طريق ترقية التقنيات المثبتة"
+
+#: templates/services.html
+msgid "IV. Consulting"
+msgstr "رابعاً: الاستشارات"
+
+#: templates/services.html
+msgid "Provide advice to reduce losses"
+msgstr "تقديم المشورة لتقليل الخسائر"
+
+#: templates/services.html
+msgid "Plan care strategies"
+msgstr "تخطيط استراتيجيات الرعاية"
+
+#: templates/services.html
+msgid "Ready to Optimize Your Solar System?"
+msgstr "هل أنت مستعد لتحسين نظامك الشمسي؟"
+
+#: templates/projects.html
+msgid "Our Journey to Peak Performance"
+msgstr "رحلتنا نحو الأداء القصوى"
+
+#: templates/projects.html
+msgid "Our Projects"
+msgstr "مشاريعنا"
+
+#: templates/projects.html
+msgid "We are posting our done and ongoing projects here. Follow our journey as we help renewable energy systems achieve peak performance."
+msgstr "ننشر مشاريعنا المنجزة والمستمرة هنا. تابع رحلتنا بينما نساعد أنظمة الطاقة المتجددة على تحقيق الأداء القصوى."
+
+#: templates/projects.html
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: templates/projects.html
+msgid "Installed System Info"
+msgstr "معلومات النظام المثبت"
+
+#: templates/projects.html
+msgid "Ongoing"
+msgstr "قيد التنفيذ"
+
+#: templates/projects.html
+msgid "Completed"
+msgstr "مكتمل"
+
+#: templates/projects.html
+msgid "No projects available yet. Stay tuned for updates!"
+msgstr "لا توجد مشاريع متاحة بعد. ترقب التحديثات!"
+
+#: templates/projects.html
+msgid "Want to Work With Us?"
+msgstr "هل تريد العمل معنا؟"
+
+#: templates/contact.html
+msgid "Get In Touch With Us"
+msgstr "تواصل معنا"
+
+#: templates/contact.html
+msgid "Direct Contact Form"
+msgstr "نموذج الاتصال المباشر"
+
+#: templates/contact.html
+msgid "Thank you for contacting us! We will get back to you soon."
+msgstr "شكراً لتواصلك معنا! سنعود إليك قريباً."
+
+#: templates/contact.html
+msgid "Name"
+msgstr "الاسم"
+
+#: templates/contact.html
+msgid "Organization"
+msgstr "المنظمة"
+
+#: templates/contact.html
+msgid "Select organization type"
+msgstr "اختر نوع المنظمة"
+
+#: templates/contact.html
+msgid "House"
+msgstr "منزل"
+
+#: templates/contact.html
+msgid "Residential Building"
+msgstr "مبنى سكني"
+
+#: templates/contact.html
+msgid "Company"
+msgstr "شركة"
+
+#: templates/contact.html
+msgid "Factory"
+msgstr "مصنع"
+
+#: templates/contact.html
+msgid "Solar Power Plant"
+msgstr "محطة طاقة شمسية"
+
+#: templates/contact.html
+msgid "Other"
+msgstr "أخرى"
+
+#: templates/contact.html
+msgid "Location"
+msgstr "الموقع"
+
+#: templates/contact.html
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: templates/contact.html
+msgid "Phone"
+msgstr "الهاتف"
+
+#: templates/contact.html
+msgid "Message"
+msgstr "الرسالة"
+
+#: templates/contact.html
+msgid "Send Message"
+msgstr "إرسال الرسالة"
+
+#: templates/contact.html
+msgid "Address"
+msgstr "العنوان"
+
+#: templates/contact.html
+msgid "Hebron - Kharas - Safryah St."
+msgstr "الخليل - خراس - شارع صفرية"
+
+#: templates/knowledge.html
+msgid "News, Articles, and Educational Content"
+msgstr "الأخبار والمقالات والمحتوى التعليمي"
+
+#: templates/knowledge.html
+msgid "Latest Updates"
+msgstr "أحدث التحديثات"
+
+#: templates/knowledge.html
+msgid "News & Updates"
+msgstr "الأخبار والتحديثات"
+
+#: templates/knowledge.html
+msgid "Article"
+msgstr "مقال"
+
+#: templates/knowledge.html
+msgid "Research Summary"
+msgstr "ملخص البحث"
+
+#: templates/knowledge.html
+msgid "Educational Content"
+msgstr "المحتوى التعليمي"
+
+#: templates/knowledge.html
+msgid "No articles available yet. Stay tuned for updates!"
+msgstr "لا توجد مقالات متاحة بعد. ترقب التحديثات!"
+
+#: templates/knowledge.html
+msgid "Browse by Category"
+msgstr "تصفح حسب الفئة"
+
+#: templates/knowledge.html
+msgid "Latest news and company updates"
+msgstr "أحدث الأخبار وتحديثات الشركة"
+
+#: templates/knowledge.html
+msgid "In-depth articles on solar energy"
+msgstr "مقالات متعمقة حول الطاقة الشمسية"
+
+#: templates/knowledge.html
+msgid "Research findings and insights"
+msgstr "نتائج البحث ورؤى"
+
+#: templates/knowledge.html
+msgid "Learn about solar energy systems"
+msgstr "تعرف على أنظمة الطاقة الشمسية"
+
+#: templates/knowledge.html
+msgid "Have Questions?"
+msgstr "لديك أسئلة؟"
+
+#: website/models.py
+msgid "Title"
+msgstr "العنوان"
+
+#: website/models.py
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: website/models.py
+msgid "Installed System Info"
+msgstr "معلومات النظام المثبت"
+
+#: website/models.py
+msgid "Image"
+msgstr "الصورة"
+
+#: website/models.py
+msgid "Is Ongoing"
+msgstr "قيد التنفيذ"
+
+#: website/models.py
+msgid "Created At"
+msgstr "تم الإنشاء في"
+
+#: website/models.py
+msgid "Project"
+msgstr "مشروع"
+
+#: website/models.py
+msgid "Projects"
+msgstr "المشاريع"
+
+#: website/models.py
+msgid "Category"
+msgstr "الفئة"
+
+#: website/models.py
+msgid "Content"
+msgstr "المحتوى"
+
+#: website/models.py
+msgid "Knowledge Article"
+msgstr "مقال معرفي"
+
+#: website/models.py
+msgid "Knowledge Articles"
+msgstr "المقالات المعرفية"
