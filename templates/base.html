@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#D4AF37">
     <title>HelioKeeper — Protecting Solar Energy Production</title>
     <meta name="description" content="HelioKeeper preserves solar energy production through smarter strategies and technology. Every Watt Matters.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -645,6 +646,7 @@
             border: 1px solid rgba(212, 175, 55, 0.2);
         }
     </style>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
     {% block extra_css %}{% endblock %}
 </head>
 <body class="page-background" data-bg="{% if background_image %}{{ background_image }}{% else %}{% static 'images/default-bg.jpg' %}{% endif %}">
@@ -659,7 +661,7 @@
             <button class="navbar-toggler" onclick="toggleMobileMenu()">
                 <i class="fas fa-bars"></i>
             </button>
-            <ul class="navbar-nav" id="navbarNav">
+            <ul class="navbar-nav" id="navbarNav" aria-label="Primary navigation">
                 <li class="nav-item">
                     <a class="nav-link" href="{% url 'home' %}">{% trans "Home" %}</a>
                 </li>
@@ -736,15 +738,48 @@
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const body = document.querySelector('.page-background');
-            const bgUrl = body.getAttribute('data-bg');
+            const bgUrl = body?.getAttribute('data-bg');
             if (bgUrl) {
                 body.style.backgroundImage = `url('${bgUrl}')`;
             }
+
+            const nav = document.getElementById('navbarNav');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const currentPath = window.location.pathname.replace(/\/$/, '');
+
+            navLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (!href) return;
+                const hrefPath = href.replace(/\/$/, '');
+                if (hrefPath === '/' && currentPath === '') {
+                    link.classList.add('active');
+                } else if (hrefPath !== '/' && currentPath.includes(hrefPath)) {
+                    link.classList.add('active');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    nav?.classList.remove('mobile-open');
+                });
+            });
+
+            document.addEventListener('click', function(event) {
+                if (!event.target.closest('.navbar')) {
+                    nav?.classList.remove('mobile-open');
+                }
+            });
+
+            document.addEventListener('keydown', function(event) {
+                if (event.key === 'Escape') {
+                    nav?.classList.remove('mobile-open');
+                }
+            });
         });
 
         function toggleMobileMenu() {
             const nav = document.getElementById('navbarNav');
-            nav.classList.toggle('mobile-open');
+            nav?.classList.toggle('mobile-open');
         }
     </script>
     {% block extra_js %}{% endblock %}
