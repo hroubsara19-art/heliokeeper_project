@@ -25,8 +25,8 @@
             --secondary: #ffffff;
             --secondary-foreground: #000000;
             --muted: #ffffff;
-            --muted-foreground: #333333;
-            --accent: #FFD700;
+            --muted-foreground: #000000;
+            --accent: #D4AF37;
             --accent-foreground: #000000;
             --destructive: #000000;
             --destructive-foreground: #ffffff;
@@ -41,9 +41,9 @@
             --sidebar-accent-foreground: #000000;
             --sidebar-border: #000000;
             --sidebar-ring: #D4AF37;
-            --gradient-sunset: linear-gradient(135deg, #FFD700 0%, #D4AF37 45%, #B8860B 100%);
-            --gradient-sky: linear-gradient(180deg, #000000 0%, #D4AF37 60%, #FFD700 100%);
-            --gradient-warm: linear-gradient(135deg, #ffffff, #ffffff);
+            --gradient-sunset: linear-gradient(135deg, #ffffff 0%, #F5E29A 50%, #D4AF37 100%);
+            --gradient-sky: linear-gradient(180deg, #000000 0%, #111111 60%, #D4AF37 100%);
+            --gradient-warm: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
             --shadow-warm: 0 20px 50px -20px rgba(212, 175, 55, 0.3);
             --shadow-soft: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
         }
@@ -132,6 +132,26 @@
             font-weight: 700;
             font-size: 1.125rem;
             letter-spacing: -0.02em;
+        }
+
+        .navbar-brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.05;
+        }
+
+        .navbar-brand-title {
+            font-size: 1.05rem;
+            font-weight: 800;
+        }
+
+        .navbar-brand-tagline {
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-top: 2px;
         }
 
         .navbar-brand-icon {
@@ -625,7 +645,7 @@
 
         .form-control:focus {
             border-color: var(--ring);
-            box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.25);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.25);
         }
 
         textarea.form-control {
@@ -649,14 +669,17 @@
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
     {% block extra_css %}{% endblock %}
 </head>
-<body class="page-background" data-bg="{% if background_image %}{{ background_image }}{% else %}{% static 'images/default-bg.jpg' %}{% endif %}">
+<body class="page-background" data-bg="{% if background_image %}{{ background_image }}{% else %}{% static 'images/hero-bg.png' %}{% endif %}">
     <nav class="navbar">
         <div class="container">
             <a class="navbar-brand" href="{% url 'home' %}">
                 <span class="navbar-brand-icon">
                     <i class="fas fa-sun"></i>
                 </span>
-                HelioKeeper
+                <span class="navbar-brand-text">
+                    <span class="navbar-brand-title">HelioKeeper</span>
+                    <span class="navbar-brand-tagline">Every Watt Matters</span>
+                </span>
             </a>
             <button class="navbar-toggler" onclick="toggleMobileMenu()">
                 <i class="fas fa-bars"></i>
