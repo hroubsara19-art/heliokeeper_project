@@ -48,6 +48,11 @@ msgid "Contact Information"
 msgstr "معلومات الاتصال"
 
 #: templates/base.html
+#: templates/contact.html
+msgid "Contact Info"
+msgstr "معلومات الاتصال"
+
+#: templates/base.html
 msgid "Follow Us"
 msgstr "تابعنا"
 
@@ -76,8 +81,12 @@ msgid "Challenge Origin"
 msgstr "أصل التحدي"
 
 #: templates/home.html
-msgid "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance. Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
-msgstr "أنظمة الطاقة الشمسية معرضة باستمرار للظروف البيئية، مثل الغبار والأوساخ التي يمكن أن تقلل تدريجياً من أدائها. بمرور الوقت، تتراكم هذه الآثار، ودمجها مع ممارسات الرعاية غير الفعالة يمكن أن يؤدي إلى خسائر كبيرة في الطاقة تتراوح بين 20 و 40% من إنتاج الطاقة السنوي."
+msgid "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance."
+msgstr "أنظمة الطاقة الشمسية معرضة باستمرار للظروف البيئية، مثل الغبار والأوساخ التي يمكن أن تقلل تدريجياً من أدائها."
+
+#: templates/home.html
+msgid "Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
+msgstr "بمرور الوقت، تتراكم هذه الآثار، ودمجها مع ممارسات الرعاية غير الفعالة يمكن أن يؤدي إلى خسائر كبيرة في الطاقة تتراوح بين 20 و 40% من إنتاج الطاقة السنوي."
 
 #: templates/home.html
 msgid "Dust & Dirt"
@@ -548,8 +557,12 @@ msgid "Address"
 msgstr "العنوان"
 
 #: templates/contact.html
-msgid "Hebron - Kharas - Safryah St."
-msgstr "الخليل - خراس - شارع صفرية"
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#: templates/contact.html
+msgid "Hebron - Kharas"
+msgstr "الخليل - خراس"
 
 #: templates/knowledge.html
 msgid "News, Articles, and Educational Content"
@@ -646,6 +659,50 @@ msgstr "المحتوى"
 #: website/models.py
 msgid "Knowledge Article"
 msgstr "مقال معرفي"
+
+#: templates/home.html
+msgid "At"
+msgstr "في"
+
+#: templates/home.html
+msgid "we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance."
+msgstr "نركز على الحفاظ على إنتاج الطاقة الشمسية من خلال تقنيات أذكى، مما يساعد الأنظمة على العمل دائمًا بأداء قمة."
+
+#: templates/home.html
+msgid "At HelioKeeper, we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance."
+msgstr "في HelioKeeper، نركز على الحفاظ على إنتاج الطاقة الشمسية من خلال تقنيات أذكى، مما يساعد الأنظمة على العمل دائمًا بأداء قمة."
+
+#: templates/technology.html
+msgid "As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At"
+msgstr "مع استمرار أنظمة الطاقة الشمسية في النمو من حيث العدد والحجم، أصبحت طرق الرعاية التقليدية أقل كفاءة وأقل اتساقًا وأصعب في الإدارة. لتعظيم إنتاج الطاقة وتقليل الخسائر التي يمكن تجنبها، تحتاج الصناعة إلى حلول أذكى وأكثر موثوقية. في"
+
+#: templates/technology.html
+msgid "we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization."
+msgstr "نستخدم التكنولوجيا لمساعدة الأنظمة الشمسية على العمل بأداء قمة من خلال الرعاية الذكية والحفاظ على الأداء والتحسين المستمر."
+
+#: templates/about.html
+msgid "Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices."
+msgstr "غيّرت الطاقة الشمسية طريقة توليدنا للكهرباء. العديد من المنازل والشركات والمجتمعات بأكملها تعمل الآن بالطاقة الشمسية. ومع ذلك، مع استمرار تركيب الطاقة الشمسية في النمو، لا تزال بعض التحديات تواجهها، أحدها هو الفقد التدريجي في الأداء الناتج عن التسوس وممارسات الرعاية غير الفعالة."
+
+#: templates/about.html
+msgid "We observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power."
+msgstr "لاحظنا أن العديد من الأنظمة تتلقى رعاية مناسبة خلال سنواتها الأولى، ولكن بمرور الوقت، تصبح عمليات التفتيش أقل تكرارًا؛ وتفقد جداول الرعاية فعاليتها وتصبح عشوائية؛ وتتراكم خسائر الطاقة. يمكن أن تؤثر هذه الخسائر بشكل كبير على مالكي الأنظمة والمستثمرين من خلال تقليل الطاقة السنوية بنسبة تتراوح بين 20 و 40%."
+
+#: templates/about.html
+msgid "While much of the industry focuses on generating energy, we asked a different question:"
+msgstr "بينما يركز جزء كبير من الصناعة على توليد الطاقة، طرحنا سؤالاً مختلفًا:"
+
+#: templates/about.html
+msgid "How can we protect the energy that is already being produced?"
+msgstr "كيف يمكننا حماية الطاقة التي يتم إنتاجها بالفعل؟"
+
+#: templates/about.html
+msgid "That question inspired the creation of"
+msgstr "ألهم هذا السؤال إنشاء"
+
+#: templates/about.html
+msgid "We are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime. As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance."
+msgstr "نحن نطور تقنيات وحلولًا للحفاظ على الأداء تساعد أنظمة الطاقة الشمسية على العمل بكامل إمكاناتها طوال عمرها الافتراضي. بينما نواصل ترقية تقنياتنا، تظل مهمتنا كما هي: حماية إنتاج الطاقة وتعظيم أداء النظام."
 
 #: website/models.py
 msgid "Knowledge Articles"

@@ -5,16 +5,25 @@
 <!-- Hero Section -->
 <section class="hero-section">
     <div class="container">
-        <h1 class="hero-title">{% trans "Protecting Solar Energy Production Through Smarter Strategies" %}</h1>
-        <p class="hero-subtitle">{% trans "Every Watt Matters." %}</p>
+        <h1 class="hero-title">{% trans "Keep Energy Production Through Smart Strategies" %}</h1>
+        <p class="hero-subtitle">{% trans '"Every Watt Matters"' %}</p>
         
         <div style="margin: 32px 0;">
-            <div style="aspect-ratio: 16/9; max-width: 800px; margin: 0 auto; border-radius: 24px; overflow: hidden; background: var(--gradient-warm); box-shadow: var(--shadow-warm); display: flex; align-items: center; justify-content: center;">
-                <div style="text-align: center; color: var(--foreground);">
-                    <div style="display: inline-flex; height: 80px; width: 80px; align-items: center; justify-content: center; border-radius: 50%; background: var(--gradient-sunset); box-shadow: var(--shadow-warm); margin-bottom: 12px;">
-                        <i class="fas fa-play" style="color: white; font-size: 32px; margin-left: 4px;"></i>
+            <div id="video-container" style="aspect-ratio: 16/9; max-width: 800px; margin: 0 auto; border-radius: 24px; overflow: hidden; background: var(--gradient-warm); box-shadow: var(--shadow-warm); position: relative; cursor: pointer; transition: all 0.3s ease;">
+                <video id="intro-video" style="width: 100%; height: 100%; object-fit: cover;" muted playsinline preload="none" poster="{% static 'images/hero-bg.png' %}">
+                    <source src="{% static 'videos/intro.mp4' %}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div id="video-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.3);">
+                    <div style="text-align: center; color: white;">
+                        <div style="display: inline-flex; height: 80px; width: 80px; align-items: center; justify-content: center; border-radius: 50%; background: var(--gradient-sunset); box-shadow: var(--shadow-warm); margin-bottom: 12px;">
+                            <i class="fas fa-play" style="color: white; font-size: 32px; margin-left: 4px;"></i>
+                        </div>
+                        <p style="font-weight: 600;">{% trans "Company Introduction Video" %}</p>
                     </div>
-                    <p style="font-weight: 600;">{% trans "Company Introduction Video" %}</p>
+                </div>
+                <div id="sound-indicator" style="position: absolute; top: 16px; right: 16px; display: none; align-items: center; justify-content: center; width: 48px; height: 48px; background: rgba(0,0,0,0.7); border-radius: 50%; color: white; font-size: 24px; z-index: 10;">
+                    <i class="fas fa-volume-mute"></i>
                 </div>
             </div>
         </div>
@@ -23,7 +32,7 @@
             <a href="{% url 'contact' %}" class="btn-primary-custom">
                 <i class="fas fa-envelope"></i> {% trans "Contact Us" %}
             </a>
-            <a href="#intro-video" class="btn-secondary-custom">
+            <a href="#intro-video" class="btn-primary-custom" id="play-video-btn">
                 <i class="fas fa-play"></i> {% trans "Company Introduction Video" %}
             </a>
         </div>
@@ -33,64 +42,57 @@
 <!-- Challenge Origin Section -->
 <section class="content-section">
     <div class="container">
-        <div class="grid-2" style="align-items: start;">
-            <div>
-                <span style="font-size: 0.875rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">01</span>
-                <h2 style="font-size: 2rem; font-weight: 700; margin-top: 8px;">{% trans "Challenge Origin" %}</h2>
-            </div>
-            <div style="margin-bottom: 24px;">
-                <p style="font-size: 1.125rem; color: var(--muted-foreground); line-height: 1.75;">
-                    {% trans "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance. Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production." %}
-                </p>
-                <div class="concept-map">
-                    <div class="concept-item warn">{% trans "Dust & Dirt" %}</div>
-                    <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-                    <div class="concept-item warn">{% trans "Performance Loss" %}</div>
-                    <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-                    <div class="concept-item warn">{% trans "Reduced Energy Production" %}</div>
-                    <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-                    <div class="concept-item warn">{% trans "Lower Return on Investment" %}</div>
-                </div>
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 24px;">{% trans "Challenge Origin" %}</h2>
+            <p style="font-size: 1.125rem; color: var(--muted-foreground); line-height: 1.75; margin-bottom: 16px;">
+                {% trans "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance." %}
+            </p>
+            <p style="font-size: 1.125rem; color: var(--muted-foreground); line-height: 1.75; margin-bottom: 24px;">
+                {% trans "Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production." %}
+            </p>
+            <div class="concept-map" style="flex-wrap: nowrap; overflow-x: auto;">
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Soiling" %}</div>
+                <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Performance Loss" %}</div>
+                <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Energy Reduction" %}</div>
+                <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Money Loss" %}</div>
             </div>
         </div>
     </div>
 </section>
 
 <!-- HelioKeeper Approach Section -->
-<section style="background: var(--gradient-warm); padding: 96px 16px;">
+<section style="background: rgba(255, 255, 255, 0.7); padding: 96px 16px;">
     <div class="container">
-        <div class="grid-2" style="align-items: start;">
-            <div>
-                <span style="font-size: 0.875rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">02</span>
-                <h2 style="font-size: 2rem; font-weight: 700; margin-top: 8px;">{% trans "HelioKeeper Approach" %}</h2>
-            </div>
-            <div style="margin-bottom: 24px;">
-                <p style="font-size: 1.125rem; color: var(--foreground); line-height: 1.75; opacity: 0.85;">
-                    {% trans "At HelioKeeper, we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance." %}
-                </p>
-                <div class="concept-map">
-                    <div class="concept-item primary">{% trans "Analysis" %}</div>
-                    <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-                    <div class="concept-item primary">{% trans "Care" %}</div>
-                    <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-                    <div class="concept-item primary">{% trans "Monitoring" %}</div>
-                    <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-                    <div class="concept-item primary">{% trans "Preservation" %}</div>
-                    <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-                    <div class="concept-item primary">{% trans "Maximum Energy" %}</div>
-                </div>
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 24px;">{% trans "HelioKeeper Approach" %}</h2>
+            <p style="font-size: 1.125rem; color: var(--foreground); line-height: 1.75; opacity: 0.85; margin-bottom: 24px;">
+                {% trans "At HelioKeeper, we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance." %}
+            </p>
+            <div class="concept-map" style="flex-wrap: nowrap; overflow-x: auto;">
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Analysis" %}</div>
+                <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Care" %}</div>
+                <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Monitoring" %}</div>
+                <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Preservation" %}</div>
+                <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
+                <div class="concept-item warn" style="white-space: nowrap;">{% trans "Maximum Energy" %}</div>
             </div>
         </div>
         
         <!-- Cards -->
-        <div class="grid-3" style="margin-top: 56px;">
+        <div class="grid-3 center-last-2" style="margin-top: 56px;">
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-clipboard-check"></i></div>
                 <h3 style="font-weight: 700;">{% trans "Assessment" %}</h3>
             </div>
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-cogs"></i></div>
-                <h3 style="font-weight: 700;">{% trans "Solutions" %}</h3>
+                <h3 style="font-weight: 700;">{% trans "Solution" %}</h3>
             </div>
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-tools"></i></div>
@@ -102,16 +104,16 @@
             </div>
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-level-up-alt"></i></div>
-                <h3 style="font-weight: 700;">{% trans "Upgrades" %}</h3>
+                <h3 style="font-weight: 700;">{% trans "Upgrade" %}</h3>
             </div>
         </div>
         
         <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 40px;">
             <a href="{% url 'services' %}" class="btn-primary-custom">
-                <i class="fas fa-concierge-bell"></i> {% trans "View Our Services" %}
+                <i class="fas fa-eye"></i> {% trans "View Our Services" %}
             </a>
-            <a href="{% url 'technology' %}" class="btn-secondary-custom">
-                <i class="fas fa-microchip"></i> {% trans "Explore Our Technology" %}
+            <a href="{% url 'technology' %}" class="btn-primary-custom">
+                <i class="fas fa-search"></i> {% trans "Explore Our Technology" %}
             </a>
         </div>
     </div>
@@ -125,12 +127,12 @@
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-chart-line"></i></div>
                 <h3 style="font-weight: 700;">{% trans "Performance" %}</h3>
-                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px;">{% trans "Maximize your solar system's energy output" %}</p>
+                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px;">{% trans "Maximize your system's energy output" %}</p>
             </div>
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
-                <h3 style="font-weight: 700;">{% trans "Protection" %}</h3>
-                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px;">{% trans "Protect your investment from environmental damage" %}</p>
+                <h3 style="font-weight: 700;">{% trans "Guard" %}</h3>
+                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px;">{% trans "Protect your investment from damage" %}</p>
             </div>
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-check-circle"></i></div>
@@ -140,7 +142,7 @@
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
                 <h3 style="font-weight: 700;">{% trans "Innovation" %}</h3>
-                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px;">{% trans "Cutting-edge technology for solar care" %}</p>
+                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px;">{% trans "Cutting-edge technology for energy care" %}</p>
             </div>
         </div>
     </div>
@@ -150,11 +152,120 @@
 <section class="content-section">
     <div class="container">
         <div style="overflow: hidden; border-radius: 24px; background: var(--gradient-sky); padding: 64px 32px; text-align: center; box-shadow: var(--shadow-warm);">
-            <h2 style="font-size: 2rem; font-weight: 700; color: white; margin-bottom: 32px;">{% trans "Ready to Protect Your Solar Investment?" %}</h2>
+            <h2 style="font-size: 2rem; font-weight: 700; color: white; margin-bottom: 32px;">{% trans "Ready to Protect Your Investment?" %}</h2>
             <a href="{% url 'contact' %}" class="btn-primary-custom">
                 <i class="fas fa-envelope"></i> {% trans "Contact Us" %}
             </a>
         </div>
     </div>
 </section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const videoContainer = document.getElementById('video-container');
+    const video = document.getElementById('intro-video');
+    const overlay = document.getElementById('video-overlay');
+    const soundIndicator = document.getElementById('sound-indicator');
+    const soundIcon = soundIndicator.querySelector('i');
+    const playVideoBtn = document.getElementById('play-video-btn');
+    
+    let clickCount = 0;
+    let clickTimer = null;
+    let isFullscreen = false;
+
+    // Play video button click
+    if (playVideoBtn) {
+        playVideoBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (video.paused) {
+                video.play();
+                overlay.style.display = 'none';
+                soundIndicator.style.display = 'flex';
+            } else {
+                video.pause();
+                overlay.style.display = 'flex';
+                soundIndicator.style.display = 'none';
+            }
+            // Scroll to video
+            videoContainer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    }
+
+    // Single click: play/pause
+    videoContainer.addEventListener('click', function(e) {
+        e.preventDefault();
+        clickCount++;
+        
+        if (clickCount === 1) {
+            clickTimer = setTimeout(function() {
+                // Single click - toggle play/pause
+                if (video.paused) {
+                    video.play();
+                    overlay.style.display = 'none';
+                    soundIndicator.style.display = 'flex';
+                } else {
+                    video.pause();
+                    overlay.style.display = 'flex';
+                    soundIndicator.style.display = 'none';
+                }
+                clickCount = 0;
+            }, 300);
+        } else if (clickCount === 2) {
+            clearTimeout(clickTimer);
+            // Double click - toggle fullscreen
+            if (!isFullscreen) {
+                if (videoContainer.requestFullscreen) {
+                    videoContainer.requestFullscreen();
+                } else if (videoContainer.webkitRequestFullscreen) {
+                    videoContainer.webkitRequestFullscreen();
+                } else if (videoContainer.msRequestFullscreen) {
+                    videoContainer.msRequestFullscreen();
+                }
+                isFullscreen = true;
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                } else if (document.webkitExitFullscreen) {
+                    document.webkitExitFullscreen();
+                } else if (document.msExitFullscreen) {
+                    document.msExitFullscreen();
+                }
+                isFullscreen = false;
+            }
+            clickCount = 0;
+        }
+    });
+
+    // Sound indicator click - toggle mute/unmute
+    soundIndicator.addEventListener('click', function(e) {
+        e.stopPropagation();
+        if (video.muted) {
+            video.muted = false;
+            soundIcon.className = 'fas fa-volume-up';
+        } else {
+            video.muted = true;
+            soundIcon.className = 'fas fa-volume-mute';
+        }
+    });
+
+    // Handle fullscreen change
+    document.addEventListener('fullscreenchange', function() {
+        isFullscreen = !!document.fullscreenElement;
+    });
+    document.addEventListener('webkitfullscreenchange', function() {
+        isFullscreen = !!document.webkitFullscreenElement;
+    });
+    document.addEventListener('msfullscreenchange', function() {
+        isFullscreen = !!document.msFullscreenElement;
+    });
+
+    // When video ends, show overlay again
+    video.addEventListener('ended', function() {
+        overlay.style.display = 'flex';
+        soundIndicator.style.display = 'none';
+        video.currentTime = 0;
+    });
+});
+</script>
+
 {% endblock %}

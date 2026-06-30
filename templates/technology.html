@@ -1,113 +1,89 @@
 {% extends 'base.html' %}
-{% load i18n static %}
+{% load static %}
+
+{% block title %}Technology - HelioKeeper{% endblock %}
 
 {% block content %}
-<!-- Hero Section -->
 <section class="page-hero">
     <div class="container">
-        <span style="font-size: 0.875rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">{% trans "Technology" %}</span>
-        <h1 style="font-size: 2.5rem; font-weight: 700; margin-top: 8px;">{% trans "Technology-Driven Performance Preservation" %}</h1>
+        <span>Technology</span>
+        <h1>Technology-Driven Performance Preservation</h1>
     </div>
 </section>
 
-<!-- Why Technology Matters Section -->
 <section class="content-section">
     <div class="container">
-        <div style="max-width: 768px; margin: 0 auto;">
-            <h2 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 20px;">{% trans "Why Does Technology Matter?" %}</h2>
-            <p style="font-size: 1.125rem; color: var(--muted-foreground); line-height: 1.75;">
-                {% trans "As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At HelioKeeper, we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization." %}
-            </p>
+        <div style="max-width:768px;margin:0 auto;">
+            <h2 style="font-size:1.75rem;font-weight:700;margin-bottom:20px;">Why Does Technology Matter?</h2>
+            <p style="font-size:1.125rem;color:var(--muted-foreground);line-height:1.75;margin-bottom:16px;text-align:justify;">As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At HelioKeeper, we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization.</p>
         </div>
     </div>
 </section>
 
-<!-- HydroSwip Technology Section -->
 <section class="content-section">
     <div class="container">
-        <div class="grid-2" style="align-items: center; gap: 40px;">
-            <div style="border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-warm);">
-                <div style="aspect-ratio: 16/10; background: var(--gradient-warm); display: flex; align-items: center; justify-content: center;">
-                    <i class="fas fa-tint" style="font-size: 64px; color: var(--primary);"></i>
+        <div class="grid-2" style="align-items:center;gap:40px;">
+            <div style="border-radius:24px;overflow:hidden;box-shadow:var(--shadow-warm);">
+                <div style="aspect-ratio:16/10;background:var(--gradient-warm);display:flex;align-items:center;justify-content:center;">
+                    <i class="fas fa-tint" style="font-size:64px;color:var(--primary);"></i>
                 </div>
             </div>
             <div>
-                <div style="display: inline-flex; align-items: center; gap: 8px; border-radius: 9999px; background: rgba(212, 175, 55, 0.16); color: var(--primary); padding: 6px 12px; font-size: 0.75rem; font-weight: 600; margin-bottom: 12px;">
-                    <i class="fas fa-tint" style="font-size: 14px;"></i> HydroSwip
+                <div style="display:inline-flex;align-items:center;gap:8px;border-radius:9999px;background:rgba(212,175,55,0.16);color:var(--primary);padding:6px 12px;font-size:0.75rem;font-weight:600;margin-bottom:12px;">
+                    <i class="fas fa-tint" style="font-size:14px;"></i> HydroSwipe
                 </div>
-                <h2 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 16px;">{% trans "HydroSwip Technology" %}</h2>
-                <p style="color: var(--muted-foreground); line-height: 1.75; margin-bottom: 32px;">
-                    {% trans "The HydroSwip System is HelioKeeper's first technology, designed to address one of the most common causes of solar performance loss: dust and dirt accumulation. The system uses a network of pumps, pipes, and nozzles to distribute water across solar panels, providing effective and rapid cleaning. HydroSwip supports maintaining high energy production long-term. Built with flexibility in mind, HydroSwip can be customized to meet the requirements of different solar installations, from residential systems to large-scale solar plants." %}
-                </p>
-                <h3 style="font-weight: 600; margin-bottom: 16px;">{% trans "Benefits" %}</h3>
-                <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
-                    <li style="display: flex; align-items: start; gap: 12px;">
-                        <span style="display: inline-flex; height: 20px; width: 20px; align-items: center; justify-content: center; border-radius: 50%; background: var(--primary); color: white; margin-top: 2px; font-size: 12px;">✓</span>
-                        <span>{% trans "Customized technology solutions" %}</span>
-                    </li>
-                    <li style="display: flex; align-items: start; gap: 12px;">
-                        <span style="display: inline-flex; height: 20px; width: 20px; align-items: center; justify-content: center; border-radius: 50%; background: var(--primary); color: white; margin-top: 2px; font-size: 12px;">✓</span>
-                        <span>{% trans "Consistent and smart care" %}</span>
-                    </li>
-                    <li style="display: flex; align-items: start; gap: 12px;">
-                        <span style="display: inline-flex; height: 20px; width: 20px; align-items: center; justify-content: center; border-radius: 50%; background: var(--primary); color: white; margin-top: 2px; font-size: 12px;">✓</span>
-                        <span>{% trans "Reduced labor dependency" %}</span>
-                    </li>
-                    <li style="display: flex; align-items: start; gap: 12px;">
-                        <span style="display: inline-flex; height: 20px; width: 20px; align-items: center; justify-content: center; border-radius: 50%; background: var(--primary); color: white; margin-top: 2px; font-size: 12px;">✓</span>
-                        <span>{% trans "Maintain high energy performance" %}</span>
-                    </li>
-                    <li style="display: flex; align-items: start; gap: 12px;">
-                        <span style="display: inline-flex; height: 20px; width: 20px; align-items: center; justify-content: center; border-radius: 50%; background: var(--primary); color: white; margin-top: 2px; font-size: 12px;">✓</span>
-                        <span>{% trans "Scalable technology" %}</span>
-                    </li>
+                <h2 style="font-size:1.75rem;font-weight:700;margin-bottom:16px;">HydroSwipe Technology</h2>
+                <p style="color:var(--muted-foreground);line-height:1.75;margin-bottom:32px;text-align:justify;">The HydroSwipe System is HelioKeeper's first technology, designed to address one of the most common causes of solar performance loss: dust and dirt accumulation. The system uses a network of pumps, pipes, and nozzles to distribute water across solar panels, providing effective and rapid cleaning. HydroSwipe supports maintaining high energy production long-term. Built with flexibility in mind, HydroSwipe can be customized to meet the requirements of different solar installations, from residential systems to large-scale solar plants.</p>
+                <h3 style="font-weight:600;margin-bottom:16px;">Benefits</h3>
+                <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
+                    <li style="display:flex;align-items:start;gap:12px;"><span style="display:inline-flex;height:20px;width:20px;align-items:center;justify-content:center;border-radius:50%;background:var(--primary);color:white;margin-top:2px;font-size:12px;">✓</span><span>Customized technology solutions</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><span style="display:inline-flex;height:20px;width:20px;align-items:center;justify-content:center;border-radius:50%;background:var(--primary);color:white;margin-top:2px;font-size:12px;">✓</span><span>Consistent and smart care</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><span style="display:inline-flex;height:20px;width:20px;align-items:center;justify-content:center;border-radius:50%;background:var(--primary);color:white;margin-top:2px;font-size:12px;">✓</span><span>Reduced labor dependency</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><span style="display:inline-flex;height:20px;width:20px;align-items:center;justify-content:center;border-radius:50%;background:var(--primary);color:white;margin-top:2px;font-size:12px;">✓</span><span>Maintain high energy performance</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><span style="display:inline-flex;height:20px;width:20px;align-items:center;justify-content:center;border-radius:50%;background:var(--primary);color:white;margin-top:2px;font-size:12px;">✓</span><span>Scalable technology</span></li>
                 </ul>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Technology Roadmap Section -->
 <section class="content-section">
     <div class="container">
-        <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 40px;">{% trans "Technology Roadmap" %}</h2>
-        <div class="concept-map">
-            <div class="card-custom" style="padding: 20px 24px; min-width: 170px;">
-                <div style="font-size: 0.75rem; color: var(--primary); font-weight: 700;">01</div>
-                <div style="font-weight: 600; margin-top: 4px;">{% trans "Soiling Analytics" %}</div>
+        <h2 style="font-size:2rem;font-weight:700;margin-bottom:40px;">Technology Roadmap</h2>
+        <div class="concept-map" style="margin-right: 180px; flex-wrap: nowrap;">
+            <div class="card-custom" style="padding:20px 24px;min-width:150px;">
+                <div style="font-size:0.75rem;color:var(--primary);font-weight:700;">01</div>
+                <div style="font-weight:600;margin-top:4px;">Soiling Analytics</div>
             </div>
-            <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-            <div class="card-custom" style="padding: 20px 24px; min-width: 170px;">
-                <div style="font-size: 0.75rem; color: var(--primary); font-weight: 700;">02</div>
-                <div style="font-weight: 600; margin-top: 4px;">{% trans "System Installation" %}</div>
+            <div class="concept-arrow">→</div>
+            <div class="card-custom" style="padding:20px 24px;min-width:150px;">
+                <div style="font-size:0.75rem;color:var(--primary);font-weight:700;">02</div>
+                <div style="font-weight:600;margin-top:4px;">System Installation</div>
             </div>
-            <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-            <div class="card-custom" style="padding: 20px 24px; min-width: 170px;">
-                <div style="font-size: 0.75rem; color: var(--primary); font-weight: 700;">03</div>
-                <div style="font-weight: 600; margin-top: 4px;">{% trans "Smart Scheduling" %}</div>
+            <div class="concept-arrow">→</div>
+            <div class="card-custom" style="padding:20px 24px;min-width:150px;">
+                <div style="font-size:0.75rem;color:var(--primary);font-weight:700;">03</div>
+                <div style="font-weight:600;margin-top:4px;">Smart Scheduling</div>
             </div>
-            <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-            <div class="card-custom" style="padding: 20px 24px; min-width: 170px;">
-                <div style="font-size: 0.75rem; color: var(--primary); font-weight: 700;">04</div>
-                <div style="font-weight: 600; margin-top: 4px;">{% trans "Performance Management" %}</div>
+            <div class="concept-arrow">→</div>
+            <div class="card-custom" style="padding:20px 24px;min-width:150px;">
+                <div style="font-size:0.75rem;color:var(--primary);font-weight:700;">04</div>
+                <div style="font-weight:600;margin-top:4px;">Performance Management</div>
             </div>
-            <div class="concept-arrow">{% if LANGUAGE_CODE == 'ar' %}←{% else %}→{% endif %}</div>
-            <div class="card-custom" style="padding: 20px 24px; min-width: 170px;">
-                <div style="font-size: 0.75rem; color: var(--primary); font-weight: 700;">05</div>
-                <div style="font-weight: 600; margin-top: 4px;">{% trans "Continuous Technology Upgrades" %}</div>
+            <div class="concept-arrow">→</div>
+            <div class="card-custom" style="padding:20px 24px;min-width:150px;">
+                <div style="font-size:0.75rem;color:var(--primary);font-weight:700;">05</div>
+                <div style="font-weight:600;margin-top:4px;">Continuous Technology Upgrades</div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- CTA Section -->
 <section class="content-section">
     <div class="container">
-        <div style="overflow: hidden; border-radius: 24px; background: var(--gradient-sky); padding: 64px 32px; text-align: center; box-shadow: var(--shadow-warm);">
-            <h2 style="font-size: 2rem; font-weight: 700; color: white; margin-bottom: 32px;">{% trans "Interested in Our Technology?" %}</h2>
-            <a href="{% url 'contact' %}" class="btn-primary-custom">
-                <i class="fas fa-envelope"></i> {% trans "Contact Us" %}
-            </a>
+        <div style="overflow:hidden;border-radius:24px;background:var(--gradient-sky);padding:64px 32px;text-align:center;box-shadow:var(--shadow-warm);">
+            <h2 style="font-size:2rem;font-weight:700;color:white;margin-bottom:32px;">Interested in Our Technology?</h2>
+            <a href="{% url 'contact' %}" class="btn-primary-custom"><i class="fas fa-envelope"></i> Contact Us</a>
         </div>
     </div>
 </section>

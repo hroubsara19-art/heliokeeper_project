@@ -48,6 +48,11 @@ msgid "Contact Information"
 msgstr "Contact Information"
 
 #: templates/base.html
+#: templates/contact.html
+msgid "Contact Info"
+msgstr "Contact Info"
+
+#: templates/base.html
 msgid "Follow Us"
 msgstr "Follow Us"
 
@@ -76,8 +81,12 @@ msgid "Challenge Origin"
 msgstr "Challenge Origin"
 
 #: templates/home.html
-msgid "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance. Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
-msgstr "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance. Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
+msgid "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance."
+msgstr "Solar energy systems are constantly exposed to environmental conditions, such as dust and dirt that can gradually reduce their performance."
+
+#: templates/home.html
+msgid "Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
+msgstr "Over time, these effects accumulate, and combining with inefficient care practices can lead to significant energy losses between 20 and 40% of annual power production."
 
 #: templates/home.html
 msgid "Dust & Dirt"
@@ -548,8 +557,12 @@ msgid "Address"
 msgstr "Address"
 
 #: templates/contact.html
-msgid "Hebron - Kharas - Safryah St."
-msgstr "Hebron - Kharas - Safryah St."
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: templates/contact.html
+msgid "Hebron - Kharas"
+msgstr "Hebron - Kharas"
 
 #: templates/knowledge.html
 msgid "News, Articles, and Educational Content"
@@ -646,6 +659,46 @@ msgstr "Content"
 #: website/models.py
 msgid "Knowledge Article"
 msgstr "Knowledge Article"
+
+#: templates/home.html
+msgid "At"
+msgstr "At"
+
+#: templates/home.html
+msgid "we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance."
+msgstr "we focus on preserving solar energy production through smarter technologies, helping systems operate always at peak performance."
+
+#: templates/technology.html
+msgid "As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At"
+msgstr "As solar energy systems continue to grow in number and scale, traditional care methods are becoming less efficient, less consistent, and more difficult to manage. To maximize energy production and reduce avoidable losses, the industry needs smarter, more reliable solutions. At"
+
+#: templates/technology.html
+msgid "we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization."
+msgstr "we leverage technology to help solar systems operate at peak performance through intelligent care, performance preservation, and continuous optimization."
+
+#: templates/about.html
+msgid "Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices."
+msgstr "Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices."
+
+#: templates/about.html
+msgid "We observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power."
+msgstr "We observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power."
+
+#: templates/about.html
+msgid "While much of the industry focuses on generating energy, we asked a different question:"
+msgstr "While much of the industry focuses on generating energy, we asked a different question:"
+
+#: templates/about.html
+msgid "How can we protect the energy that is already being produced?"
+msgstr "How can we protect the energy that is already being produced?"
+
+#: templates/about.html
+msgid "That question inspired the creation of"
+msgstr "That question inspired the creation of"
+
+#: templates/about.html
+msgid "We are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime. As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance."
+msgstr "We are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime. As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance."
 
 #: website/models.py
 msgid "Knowledge Articles"

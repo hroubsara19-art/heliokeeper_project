@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}مركز المعرفة - HelioKeeper{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <div class="container">
+        <span>مركز المعرفة</span>
+        <h1>الأخبار والمقالات والمحتوى التعليمي</h1>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container">
+        <h2 style="font-size:2rem;font-weight:700;margin-bottom:40px;">أحدث التحديثات</h2>
+
+        {% if articles %}
+        <div class="grid-2">
+            {% for article in articles %}
+            <div class="card-custom" style="padding:0;overflow:hidden;">
+                {% if article.image %}
+                <div style="aspect-ratio:16/10;overflow:hidden;">
+                    <img src="{{ article.image.url }}" alt="{{ article.title }}" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+                {% else %}
+                <div style="aspect-ratio:16/10;background:var(--gradient-warm);display:flex;align-items:center;justify-content:center;">
+                    <i class="fas fa-newspaper" style="font-size:64px;color:var(--primary);"></i>
+                </div>
+                {% endif %}
+                <div style="padding:24px;">
+                    <div style="margin-bottom:12px;">
+                        {% if article.category == 'news' %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">الأخبار والتحديثات</span>
+                        {% elif article.category == 'article' %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">مقال</span>
+                        {% elif article.category == 'research' %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">ملخص البحث</span>
+                        {% elif article.category == 'education' %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">المحتوى التعليمي</span>
+                        {% endif %}
+                    </div>
+                    <h3 style="font-weight:700;margin-bottom:8px;">{{ article.title }}</h3>
+                    <p style="color:var(--muted-foreground);line-height:1.6;margin-bottom:12px;">{{ article.content|truncatewords:50 }}</p>
+                    <span style="font-size:0.75rem;color:var(--muted-foreground);">{{ article.created_at|date:"F d, Y" }}</span>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div style="text-align:center;padding:64px 32px;">
+            <div style="display:inline-flex;height:80px;width:80px;align-items:center;justify-content:center;border-radius:50%;background:var(--gradient-warm);margin-bottom:16px;">
+                <i class="fas fa-newspaper" style="font-size:32px;color:var(--primary);"></i>
+            </div>
+            <p style="font-size:1.125rem;color:var(--muted-foreground);">لا توجد مقالات متاحة بعد. ترقب التحديثات!</p>
+        </div>
+        {% endif %}
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container">
+        <h2 style="font-size:2rem;font-weight:700;margin-bottom:40px;">تصفح حسب الفئة</h2>
+        <div class="grid-4">
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-newspaper"></i></div><h3 style="font-weight:700;">الأخبار والتحديثات</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">أحدث الأخبار وتحديثات الشركة</p></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-file-alt"></i></div><h3 style="font-weight:700;">مقالات</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">مقالات متعمقة حول الطاقة الشمسية</p></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-flask"></i></div><h3 style="font-weight:700;">ملخصات البحث</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">نتائج البحث ورؤى</p></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-graduation-cap"></i></div><h3 style="font-weight:700;">المحتوى التعليمي</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">تعرف على أنظمة الطاقة الشمسية</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container">
+        <div style="overflow:hidden;border-radius:24px;background:var(--gradient-sky);padding:64px 32px;text-align:center;box-shadow:var(--shadow-warm);">
+            <h2 style="font-size:2rem;font-weight:700;color:white;margin-bottom:32px;">لديك أسئلة؟</h2>
+            <a href="{% url 'contact_ar' %}" class="btn-primary-custom"><i class="fas fa-envelope"></i> اتصل بنا</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

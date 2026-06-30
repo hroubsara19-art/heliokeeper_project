@@ -1,63 +1,53 @@
 {% extends 'base.html' %}
-{% load i18n static %}
+{% load static %}
+
+{% block title %}About Us - HelioKeeper{% endblock %}
 
 {% block content %}
-<!-- Hero Section -->
 <section class="page-hero">
     <div class="container">
-        <span style="font-size: 0.875rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">{% trans "About Us" %}</span>
-        <h1 style="font-size: 2.5rem; font-weight: 700; margin-top: 8px;">{% trans "Our Story" %}</h1>
+        <span>About Us</span>
+        <h1>Our Story</h1>
     </div>
 </section>
 
-<!-- Our Story Section -->
 <section class="content-section">
     <div class="container">
-        <div style="max-width: 768px; margin: 0 auto;">
-            <p style="font-size: 1.125rem; color: var(--foreground); line-height: 1.75; opacity: 0.85; white-space: pre-line;">
-                {% trans "Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices.\n\nWe observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power.\n\nWhile much of the industry focuses on generating energy, we asked a different question:\n\nHow can we protect the energy that is already being produced?\n\nThat question inspired the creation of HelioKeeper.\n\nWe are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime. As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance." %}
-            </p>
+        <div style="max-width:768px;margin:0 auto;">
+            <p style="font-size:1.125rem;line-height:1.75;margin-bottom:16px;text-align:justify;">Solar energy has transformed the way we generate electricity. Many homes, businesses, and entire communities are now powered by solar energy. Yet, as solar installations continue to grow, some challenges are still bothering them, one of these being the gradual loss of performance caused by soiling and ineffective care practices.</p>
+            <p style="font-size:1.125rem;line-height:1.75;margin-bottom:16px;text-align:justify;">We observed that many systems receive proper care during their early years, but over time, inspections become less frequent; care schedules lose effectiveness and become random; and energy losses accumulate. These losses can significantly impact both system owners and investors by reducing between 20 and 40% of annual power.</p>
+            <p style="font-size:1.125rem;line-height:1.75;margin-bottom:16px;text-align:justify;">While much of the industry focuses on generating energy, we asked a different question:</p>
+            <p style="font-size:1.125rem;line-height:1.75;margin-bottom:16px;text-align:justify;">How can we protect the energy that is already being produced?</p>
+            <p style="font-size:1.125rem;line-height:1.75;margin-bottom:16px;text-align:justify;">That question inspired the creation of HelioKeeper.</p>
+            <p style="font-size:1.125rem;line-height:1.75;text-align:justify;">We are developing technologies and performance-preserving solutions that help solar energy systems operate at their full potential throughout their lifetime. As we continue to upgrade our techs, our mission remains the same: to protect energy production and maximize system performance.</p>
         </div>
     </div>
 </section>
 
-<!-- Mission & Vision Section -->
 <section class="content-section">
     <div class="container">
         <div class="grid-2">
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-bullseye"></i></div>
-                <h3 style="font-weight: 700;">{% trans "Mission" %}</h3>
-                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px; line-height: 1.6;">
-                    {% trans "To help renewable energy systems achieve and maintain their highest performance through smart technologies and strategic solutions." %}
-                </p>
+                <h3 style="font-weight:700;">Mission</h3>
+                <p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;line-height:1.6;">To help renewable energy systems achieve and maintain their highest performance through smart technologies and strategic solutions.</p>
             </div>
             <div class="card-custom">
                 <div class="card-icon"><i class="fas fa-eye"></i></div>
-                <h3 style="font-weight: 700;">{% trans "Vision" %}</h3>
-                <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-top: 8px; line-height: 1.6;">
-                    {% trans "To become a leading provider of performance preservation technologies in Palestine, the Middle East, and beyond." %}
-                </p>
+                <h3 style="font-weight:700;">Vision</h3>
+                <p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;line-height:1.6;">To become a leading provider of performance preservation technologies in Palestine, the Middle East, and beyond.</p>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Founders Message Section -->
 <section class="content-section">
     <div class="container">
-        <div style="max-width: 896px; margin: 0 auto;">
-            <div class="card-custom" style="padding: 56px; position: relative; overflow: hidden;">
-                <i class="fas fa-quote-right" style="position: absolute; top: 40px; right: 40px; font-size: 48px; color: var(--primary); opacity: 0.3;"></i>
-                <h2 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 24px;">{% trans "Founders' Message" %}</h2>
-                <p style="font-size: 1.125rem; color: var(--foreground); line-height: 1.75; opacity: 0.85; margin-bottom: 40px;">
-                    {% trans "At HelioKeeper, we believe renewable energy systems should perform at their highest potential throughout their entire lifetime. We founded HelioKeeper after recognizing a challenge in the solar industry, which is energy losses caused by environmental conditions, ineffective care strategies, and the lack of performance-preserving technologies. Driven by modernity, quality, sustainability, and engineering excellence, we develop technologies that help protect solar energy production, maximize systems performance, and support a more sustainable future. Our mission is simple: to ensure every solar installation delivers its full potential." %}
-                </p>
-                <div style="display: flex; align-items: center; gap: 16px;">
-                    <div style="height: 64px; width: 64px; border-radius: 50%; background: var(--gradient-sunset); box-shadow: var(--shadow-warm);"></div>
-                    <div style="height: 64px; width: 64px; border-radius: 50%; background: var(--gradient-sky); box-shadow: var(--shadow-warm);"></div>
-                    <p style="font-size: 0.875rem; color: var(--muted-foreground);">{% trans "Founders' Message" %}</p>
-                </div>
+        <div style="max-width:896px;margin:0 auto;">
+            <div class="card-custom" style="padding:56px;position:relative;overflow:hidden;">
+                <i class="fas fa-quote-right" style="position:absolute;top:40px;right:40px;font-size:48px;color:var(--primary);opacity:0.3;"></i>
+                <h2 style="font-size:1.75rem;font-weight:700;margin-bottom:24px;">Founders' Message</h2>
+                <p style="font-size:1.125rem;line-height:1.75;opacity:0.85;margin-bottom:40px;text-align:justify;">At HelioKeeper, we believe renewable energy systems should perform at their highest potential throughout their entire lifetime. We founded HelioKeeper after recognizing a challenge in the solar industry, which is energy losses caused by environmental conditions, ineffective care strategies, and the lack of performance-preserving technologies. Driven by modernity, quality, sustainability, and engineering excellence, we develop technologies that help protect solar energy production, maximize systems performance, and support a more sustainable future. Our mission is simple: to ensure every solar installation delivers its full potential.</p>
             </div>
         </div>
     </div>

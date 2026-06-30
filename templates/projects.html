@@ -1,83 +1,76 @@
 {% extends 'base.html' %}
-{% load i18n static %}
+{% load static %}
+
+{% block title %}Projects - HelioKeeper{% endblock %}
 
 {% block content %}
-<!-- Hero Section -->
 <section class="page-hero">
     <div class="container">
-        <span style="font-size: 0.875rem; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">{% trans "Projects" %}</span>
-        <h1 style="font-size: 2.5rem; font-weight: 700; margin-top: 8px;">{% trans "Our Journey to Peak Performance" %}</h1>
+        <span>Projects</span>
+        <h1>Our Journey to Peak Performance</h1>
     </div>
 </section>
 
-<!-- Projects Section -->
 <section class="content-section">
     <div class="container">
-        <div style="max-width: 768px; margin: 0 auto; text-align: center; margin-bottom: 40px;">
-            <p style="font-size: 1.125rem; color: var(--muted-foreground); line-height: 1.75;">
-                {% trans "We are posting our done and ongoing projects here. Follow our journey as we help renewable energy systems achieve peak performance." %}
-            </p>
+        <div style="max-width:768px;margin:0 auto;text-align:center;margin-bottom:40px;">
+            <p style="font-size:1.125rem;color:var(--muted-foreground);line-height:1.75;margin-bottom:16px;">We are posting our done and ongoing projects here. Follow our journey as we help renewable energy systems achieve peak performance.</p>
         </div>
-        
+
         {% if projects %}
         <div class="grid-2">
             {% for project in projects %}
-            <div class="card-custom" style="padding: 0; overflow: hidden;">
+            <div class="card-custom" style="padding:0;overflow:hidden;">
                 {% if project.image %}
-                <div style="aspect-ratio: 16/10; overflow: hidden;">
-                    <img src="{{ project.image.url }}" alt="{{ project.title }}" style="width: 100%; height: 100%; object-fit: cover;">
+                <div style="aspect-ratio:16/10;overflow:hidden;">
+                    <img src="{{ project.image.url }}" alt="{{ project.title }}" style="width:100%;height:100%;object-fit:cover;">
                 </div>
                 {% else %}
-                <div style="aspect-ratio: 16/10; background: var(--gradient-warm); display: flex; align-items: center; justify-content: center;">
-                    <i class="fas fa-solar-panel" style="font-size: 64px; color: var(--primary);"></i>
+                <div style="aspect-ratio:16/10;background:var(--gradient-warm);display:flex;align-items:center;justify-content:center;">
+                    <i class="fas fa-solar-panel" style="font-size:64px;color:var(--primary);"></i>
                 </div>
                 {% endif %}
-                <div style="padding: 24px;">
-                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
-                        <h3 style="font-weight: 700; margin: 0;">{{ project.title }}</h3>
+                <div style="padding:24px;">
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                        <h3 style="font-weight:700;margin:0;">{{ project.title }}</h3>
                         {% if project.is_ongoing %}
-                        <span style="display: inline-flex; align-items: center; gap: 6px; border-radius: 9999px; background: rgba(212, 175, 55, 0.1); color: var(--primary); padding: 4px 12px; font-size: 0.75rem; font-weight: 600;">
-                            <span style="display: inline-flex; height: 6px; width: 6px; border-radius: 50%; background: var(--primary);"></span>
-                            {% trans "Ongoing" %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">
+                            <span style="display:inline-flex;height:6px;width:6px;border-radius:50%;background:var(--primary);"></span> Ongoing
                         </span>
                         {% else %}
-                        <span style="display: inline-flex; align-items: center; gap: 6px; border-radius: 9999px; background: rgba(212, 175, 55, 0.1); color: var(--primary); padding: 4px 12px; font-size: 0.75rem; font-weight: 600;">
-                            <span style="display: inline-flex; height: 6px; width: 6px; border-radius: 50%; background: var(--primary);"></span>
-                            {% trans "Completed" %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">
+                            <span style="display:inline-flex;height:6px;width:6px;border-radius:50%;background:var(--primary);"></span> Completed
                         </span>
                         {% endif %}
                     </div>
-                    <div style="margin-bottom: 16px;">
-                        <span style="font-size: 0.75rem; font-weight: 600; color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.05em;">{% trans "Overview" %}</span>
-                        <p style="color: var(--foreground); margin-top: 4px; line-height: 1.6;">{{ project.overview }}</p>
+                    <div style="margin-bottom:16px;">
+                        <span style="font-size:0.75rem;font-weight:600;color:var(--muted-foreground);text-transform:uppercase;letter-spacing:0.05em;">Overview</span>
+                        <p style="color:var(--foreground);margin-top:4px;line-height:1.6;">{{ project.overview }}</p>
                     </div>
                     <div>
-                        <span style="font-size: 0.75rem; font-weight: 600; color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.05em;">{% trans "Installed System Info" %}</span>
-                        <p style="color: var(--foreground); margin-top: 4px; line-height: 1.6;">{{ project.installed_system_info }}</p>
+                        <span style="font-size:0.75rem;font-weight:600;color:var(--muted-foreground);text-transform:uppercase;letter-spacing:0.05em;">Installed System Info</span>
+                        <p style="color:var(--foreground);margin-top:4px;line-height:1.6;">{{ project.installed_system_info }}</p>
                     </div>
                 </div>
             </div>
             {% endfor %}
         </div>
         {% else %}
-        <div style="text-align: center; padding: 64px 32px;">
-            <div style="display: inline-flex; height: 80px; width: 80px; align-items: center; justify-content: center; border-radius: 50%; background: var(--gradient-warm); margin-bottom: 16px;">
-                <i class="fas fa-folder-open" style="font-size: 32px; color: var(--primary);"></i>
+        <div style="text-align:center;padding:64px 32px;">
+            <div style="display:inline-flex;height:80px;width:80px;align-items:center;justify-content:center;border-radius:50%;background:var(--gradient-warm);margin-bottom:16px;">
+                <i class="fas fa-folder-open" style="font-size:32px;color:var(--primary);"></i>
             </div>
-            <p style="font-size: 1.125rem; color: var(--muted-foreground);">{% trans "No projects available yet. Stay tuned for updates!" %}</p>
+            <p style="font-size:1.125rem;color:var(--muted-foreground);">No projects available yet. Stay tuned for updates!</p>
         </div>
         {% endif %}
     </div>
 </section>
 
-<!-- CTA Section -->
 <section class="content-section">
     <div class="container">
-        <div style="overflow: hidden; border-radius: 24px; background: var(--gradient-sky); padding: 64px 32px; text-align: center; box-shadow: var(--shadow-warm);">
-            <h2 style="font-size: 2rem; font-weight: 700; color: white; margin-bottom: 32px;">{% trans "Want to Work With Us?" %}</h2>
-            <a href="{% url 'contact' %}" class="btn-primary-custom">
-                <i class="fas fa-envelope"></i> {% trans "Contact Us" %}
-            </a>
+        <div style="overflow:hidden;border-radius:24px;background:var(--gradient-sky);padding:64px 32px;text-align:center;box-shadow:var(--shadow-warm);">
+            <h2 style="font-size:2rem;font-weight:700;color:white;margin-bottom:32px;">Want to Work With Us?</h2>
+            <a href="{% url 'contact' %}" class="btn-primary-custom"><i class="fas fa-envelope"></i> Contact Us</a>
         </div>
     </div>
 </section>

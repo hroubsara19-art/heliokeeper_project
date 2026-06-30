@@ -1,0 +1,231 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}HelioKeeper — الحفاظ على إنتاج الطاقة من خلال استراتيجيات ذكية{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <h1 class="hero-title">الحفاظ على إنتاج الطاقة من خلال استراتيجيات ذكية</h1>
+        <p class="hero-subtitle">"كل واط مهم"</p>
+
+        <div style="margin:32px 0;">
+            <div id="video-container" style="aspect-ratio:16/9;max-width:800px;margin:0 auto;border-radius:24px;overflow:hidden;background:var(--gradient-warm);box-shadow:var(--shadow-warm);position:relative;cursor:pointer;transition:all 0.3s ease;">
+                <video id="intro-video" style="width:100%;height:100%;object-fit:cover;" muted playsinline preload="none" poster="{% static 'images/hero-bg.png' %}">
+                    <source src="{% static 'videos/intro.mp4' %}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div id="video-overlay" style="position:absolute;top:0;left:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);">
+                    <div style="text-align:center;color:white;">
+                        <div style="display:inline-flex;height:80px;width:80px;align-items:center;justify-content:center;border-radius:50%;background:var(--gradient-sunset);box-shadow:var(--shadow-warm);margin-bottom:12px;">
+                            <i class="fas fa-play" style="color:white;font-size:32px;margin-right:4px;"></i>
+                        </div>
+                        <p style="font-weight:600;">فيديو تعريفي عن الشركة</p>
+                    </div>
+                </div>
+                <div id="sound-indicator" style="position:absolute;top:16px;left:16px;display:none;align-items:center;justify-content:center;width:48px;height:48px;background:rgba(0,0,0,0.7);border-radius:50%;color:white;font-size:24px;z-index:10;">
+                    <i class="fas fa-volume-mute"></i>
+                </div>
+            </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+            <a href="{% url 'contact_ar' %}" class="btn-primary-custom"><i class="fas fa-envelope"></i> اتصل بنا</a>
+            <a href="#intro-video" class="btn-primary-custom" id="play-video-btn"><i class="fas fa-play"></i> فيديو تعريفي عن الشركة</a>
+        </div>
+    </div>
+</section>
+
+<!-- أصل التحدي -->
+<section class="content-section">
+    <div class="container">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size:2rem;font-weight:700;margin-bottom:24px;">أصل التحدي</h2>
+            <p style="font-size:1.125rem;color:var(--muted-foreground);line-height:1.75;margin-bottom:16px;">
+                أنظمة الطاقة الشمسية معرضة باستمرار للظروف البيئية، مثل الغبار والأوساخ التي يمكن أن تقلل تدريجياً من أدائها.
+            </p>
+            <p style="font-size:1.125rem;color:var(--muted-foreground);line-height:1.75;margin-bottom:24px;">
+                بمرور الوقت، تتراكم هذه الآثار، ودمجها مع ممارسات الرعاية غير الفعالة يمكن أن يؤدي إلى خسائر كبيرة في الطاقة تتراوح بين 20 و 40% من إنتاج الطاقة السنوي.
+            </p>
+            <div class="concept-map">
+                <div class="concept-item warn">التلوث</div>
+                <div class="concept-arrow">←</div>
+                <div class="concept-item warn">فقدان الأداء</div>
+                <div class="concept-arrow">←</div>
+                <div class="concept-item warn">انخفاض الطاقة</div>
+                <div class="concept-arrow">←</div>
+                <div class="concept-item warn">خسارة مالية</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- نهج HelioKeeper -->
+<section style="background:rgba(255, 255, 255, 0.7);padding:96px 16px;">
+    <div class="container">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size:2rem;font-weight:700;margin-bottom:24px;">نهج HelioKeeper</h2>
+            <p style="font-size:1.125rem;color:var(--foreground);line-height:1.75;opacity:0.85;margin-bottom:24px;">
+                في HelioKeeper، نركز على الحفاظ على إنتاج الطاقة الشمسية من خلال تقنيات أذكى، مما يساعد الأنظمة على العمل دائمًا بأداء قصوى.
+            </p>
+            <div class="concept-map">
+                <div class="concept-item warn">التحليل</div>
+                <div class="concept-arrow">←</div>
+                <div class="concept-item warn">الرعاية</div>
+                <div class="concept-arrow">←</div>
+                <div class="concept-item warn">المراقبة</div>
+                <div class="concept-arrow">←</div>
+                <div class="concept-item warn">الحفاظ</div>
+                <div class="concept-arrow">←</div>
+                <div class="concept-item warn">الطاقة القصوى</div>
+            </div>
+        </div>
+
+        <div class="grid-3 center-last-2" style="margin-top:56px;">
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-clipboard-check"></i></div><h3 style="font-weight:700;">التقييم</h3></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-cogs"></i></div><h3 style="font-weight:700;">الحلول</h3></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-tools"></i></div><h3 style="font-weight:700;">التركيب</h3></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-wrench"></i></div><h3 style="font-weight:700;">الصيانة</h3></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-level-up-alt"></i></div><h3 style="font-weight:700;">الترقيات</h3></div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:40px;">
+            <a href="{% url 'services_ar' %}" class="btn-primary-custom"><i class="fas fa-eye"></i> عرض خدماتنا</a>
+            <a href="{% url 'technology_ar' %}" class="btn-primary-custom"><i class="fas fa-search"></i> استكشاف تكنولوجيتنا</a>
+        </div>
+    </div>
+</section>
+
+<!-- لماذا HelioKeeper -->
+<section class="content-section">
+    <div class="container">
+        <h2 class="section-title">لماذا HelioKeeper؟</h2>
+        <div class="grid-4">
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-chart-line"></i></div><h3 style="font-weight:700;">الأداء</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">زيادة إنتاج الطاقة لنظامك الشمسي إلى أقصى حد</p></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-shield-alt"></i></div><h3 style="font-weight:700;">الحماية</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">حماية استثمارك من الأضرار</p></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-check-circle"></i></div><h3 style="font-weight:700;">الموثوقية</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">حلول رعاية متسقة وموثوقة</p></div>
+            <div class="card-custom"><div class="card-icon"><i class="fas fa-lightbulb"></i></div><h3 style="font-weight:700;">الابتكار</h3><p style="font-size:0.875rem;color:var(--muted-foreground);margin-top:8px;">تكنولوجيا متطورة لرعاية الطاقة الشمسية</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="content-section">
+    <div class="container">
+        <div style="overflow:hidden;border-radius:24px;background:var(--gradient-sky);padding:64px 32px;text-align:center;box-shadow:var(--shadow-warm);">
+            <h2 style="font-size:2rem;font-weight:700;color:white;margin-bottom:32px;">هل أنت مستعد لحماية استثمارك؟</h2>
+            <a href="{% url 'contact_ar' %}" class="btn-primary-custom"><i class="fas fa-envelope"></i> اتصل بنا</a>
+        </div>
+    </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const videoContainer = document.getElementById('video-container');
+    const video = document.getElementById('intro-video');
+    const overlay = document.getElementById('video-overlay');
+    const soundIndicator = document.getElementById('sound-indicator');
+    const soundIcon = soundIndicator.querySelector('i');
+    const playVideoBtn = document.getElementById('play-video-btn');
+    
+    let clickCount = 0;
+    let clickTimer = null;
+    let isFullscreen = false;
+
+    // Play video button click
+    if (playVideoBtn) {
+        playVideoBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (video.paused) {
+                video.play();
+                overlay.style.display = 'none';
+                soundIndicator.style.display = 'flex';
+            } else {
+                video.pause();
+                overlay.style.display = 'flex';
+                soundIndicator.style.display = 'none';
+            }
+            // Scroll to video
+            videoContainer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    }
+
+    // Single click: play/pause
+    videoContainer.addEventListener('click', function(e) {
+        e.preventDefault();
+        clickCount++;
+        
+        if (clickCount === 1) {
+            clickTimer = setTimeout(function() {
+                // Single click - toggle play/pause
+                if (video.paused) {
+                    video.play();
+                    overlay.style.display = 'none';
+                    soundIndicator.style.display = 'flex';
+                } else {
+                    video.pause();
+                    overlay.style.display = 'flex';
+                    soundIndicator.style.display = 'none';
+                }
+                clickCount = 0;
+            }, 300);
+        } else if (clickCount === 2) {
+            clearTimeout(clickTimer);
+            // Double click - toggle fullscreen
+            if (!isFullscreen) {
+                if (videoContainer.requestFullscreen) {
+                    videoContainer.requestFullscreen();
+                } else if (videoContainer.webkitRequestFullscreen) {
+                    videoContainer.webkitRequestFullscreen();
+                } else if (videoContainer.msRequestFullscreen) {
+                    videoContainer.msRequestFullscreen();
+                }
+                isFullscreen = true;
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                } else if (document.webkitExitFullscreen) {
+                    document.webkitExitFullscreen();
+                } else if (document.msExitFullscreen) {
+                    document.msExitFullscreen();
+                }
+                isFullscreen = false;
+            }
+            clickCount = 0;
+        }
+    });
+
+    // Sound indicator click - toggle mute/unmute
+    soundIndicator.addEventListener('click', function(e) {
+        e.stopPropagation();
+        if (video.muted) {
+            video.muted = false;
+            soundIcon.className = 'fas fa-volume-up';
+        } else {
+            video.muted = true;
+            soundIcon.className = 'fas fa-volume-mute';
+        }
+    });
+
+    // Handle fullscreen change
+    document.addEventListener('fullscreenchange', function() {
+        isFullscreen = !!document.fullscreenElement;
+    });
+    document.addEventListener('webkitfullscreenchange', function() {
+        isFullscreen = !!document.webkitFullscreenElement;
+    });
+    document.addEventListener('msfullscreenchange', function() {
+        isFullscreen = !!document.msFullscreenElement;
+    });
+
+    // When video ends, show overlay again
+    video.addEventListener('ended', function() {
+        overlay.style.display = 'flex';
+        soundIndicator.style.display = 'none';
+        video.currentTime = 0;
+    });
+});
+</script>
+
+{% endblock %}

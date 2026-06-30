@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}الخدمات - HelioKeeper{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <div class="container">
+        <span>الخدمات</span>
+        <h1>خدماتنا</h1>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container">
+        <div class="grid-2">
+            <div class="card-custom">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+                    <div class="card-icon"><i class="fas fa-clipboard-check"></i></div>
+                    <span style="font-size:2rem;font-family:'Outfit','Tajawal',sans-serif;font-weight:700;color:var(--primary);opacity:0.3;">I</span>
+                </div>
+                <h3 style="font-weight:700;">تقييم أداء الطاقة الشمسية</h3>
+                <ul style="list-style:none;padding:0;margin:16px 0 0 0;display:flex;flex-direction:column;gap:10px;">
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تقييم حالة النظام</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تحليل مؤشرات الأداء</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تقييم الرعاية المطلوبة</span></li>
+                </ul>
+            </div>
+            <div class="card-custom">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+                    <div class="card-icon"><i class="fas fa-tools"></i></div>
+                    <span style="font-size:2rem;font-family:'Outfit','Tajawal',sans-serif;font-weight:700;color:var(--primary);opacity:0.3;">II</span>
+                </div>
+                <h3 style="font-weight:700;">خدمات التركيب والصيانة</h3>
+                <ul style="list-style:none;padding:0;margin:16px 0 0 0;display:flex;flex-direction:column;gap:10px;">
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تركيب تقنيات الرعاية الخاصة بنا</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">أداء صيانتها</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تشخيص الأنظمة</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">إنشاء جداول رعاية</span></li>
+                </ul>
+            </div>
+            <div class="card-custom">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+                    <div class="card-icon"><i class="fas fa-level-up-alt"></i></div>
+                    <span style="font-size:2rem;font-family:'Outfit','Tajawal',sans-serif;font-weight:700;color:var(--primary);opacity:0.3;">III</span>
+                </div>
+                <h3 style="font-weight:700;">الترقيات والتحسين</h3>
+                <ul style="list-style:none;padding:0;margin:16px 0 0 0;display:flex;flex-direction:column;gap:10px;">
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تحسين أنظمتنا عن طريق ترقية التقنيات المثبتة</span></li>
+                </ul>
+            </div>
+            <div class="card-custom">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+                    <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+                    <span style="font-size:2rem;font-family:'Outfit','Tajawal',sans-serif;font-weight:700;color:var(--primary);opacity:0.3;">IV</span>
+                </div>
+                <h3 style="font-weight:700;">الاستشارات</h3>
+                <ul style="list-style:none;padding:0;margin:16px 0 0 0;display:flex;flex-direction:column;gap:10px;">
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تقديم المشورة لتقليل الخسائر</span></li>
+                    <li style="display:flex;align-items:start;gap:12px;"><i class="fas fa-check" style="color:var(--primary);margin-top:4px;font-size:16px;"></i><span style="color:var(--muted-foreground);">تخطيط استراتيجيات الرعاية</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container">
+        <div style="overflow:hidden;border-radius:24px;background:var(--gradient-sky);padding:64px 32px;text-align:center;box-shadow:var(--shadow-warm);">
+            <h2 style="font-size:2rem;font-weight:700;color:white;margin-bottom:32px;">هل أنت مستعد لتحسين نظامك الشمسي؟</h2>
+            <a href="{% url 'contact_ar' %}" class="btn-primary-custom"><i class="fas fa-envelope"></i> اتصل بنا</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

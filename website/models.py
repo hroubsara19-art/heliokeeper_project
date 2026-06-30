@@ -73,19 +73,35 @@ class Contact(models.Model):
         ('solar_power_plant', _('Solar Power Plant')),
         ('other', _('Other')),
     ]
-    
+
+    CITY_CHOICES = [
+        ('hebron', _('Hebron')),
+        ('ramallah', _('Ramallah')),
+        ('bethlehem', _('Bethlehem')),
+        ('nablus', _('Nablus')),
+        ('jenin', _('Jenin')),
+        ('tulkarm', _('Tulkarm')),
+        ('qalqilya', _('Qalqilya')),
+        ('salfit', _('Salfit')),
+        ('jericho', _('Jericho')),
+        ('jerusalem', _('Jerusalem')),
+        ('tubas', _('Tubas')),
+        ('other', _('Other')),
+    ]
+
     name = models.CharField(max_length=200, verbose_name=_('Name'))
     organization = models.CharField(max_length=50, choices=ORGANIZATION_CHOICES, verbose_name=_('Organization'))
-    location = models.CharField(max_length=200, verbose_name=_('Location'))
-    email = models.EmailField(verbose_name=_('Email'))
+    city = models.CharField(max_length=50, choices=CITY_CHOICES, verbose_name=_('City'))
+    location_details = models.TextField(blank=True, verbose_name=_('Location Details'))
+    email = models.EmailField(blank=True, verbose_name=_('Email'))
     phone = models.CharField(max_length=20, verbose_name=_('Phone'))
     message = models.TextField(verbose_name=_('Message'))
     created_at = models.DateTimeField(auto_now_add=True, verbose_name=_('Created At'))
-    
+
     class Meta:
         verbose_name = _('Contact')
         verbose_name_plural = _('Contacts')
         ordering = ['-created_at']
-    
+
     def __str__(self):
         return self.name

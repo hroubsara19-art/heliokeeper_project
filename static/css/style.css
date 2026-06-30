@@ -31,6 +31,27 @@ body {
   line-height: 1.65;
 }
 
+p, li, blockquote, dd, figcaption {
+  color: var(--muted-foreground);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+[dir="rtl"] p, [dir="rtl"] li, [dir="rtl"] blockquote, [dir="rtl"] dd, [dir="rtl"] figcaption {
+  text-align: right;
+}
+
+[dir="rtl"] footer p, [dir="rtl"] footer h4 {
+  text-align: left;
+}
+
+.hero-subtitle,
+.page-hero p {
+  text-align: center !important;
+}
+
 body.page-background {
   background-color: var(--background);
   background-image: linear-gradient(180deg, rgba(255,255,255,0.82) 0%, rgba(255,255,255,0.95) 100%), url('/static/images/hero-bg.png');
@@ -221,8 +242,13 @@ main {
   padding: 64px 16px;
   margin: 24px 0;
   border-radius: 24px;
-  background: #ffffff;
-  box-shadow: 0 16px 48px -20px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: none;
+}
+
+/* Contact page background using hero image with subtle white overlay */
+.content-section.contact-bg {
+  background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('/static/images/hero-bg.png') center/cover no-repeat;
 }
 
 .section-title {
@@ -233,18 +259,18 @@ main {
 }
 
 .card-custom {
-  background: var(--card);
-  border: 1px solid #000000;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
   border-radius: 20px;
   padding: 24px;
-  box-shadow: var(--shadow-soft);
+  box-shadow: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
   height: 100%;
 }
 
 .card-custom:hover {
   transform: translateY(-3px);
-  box-shadow: var(--shadow-warm);
+  box-shadow: none;
 }
 
 .card-icon {
@@ -398,6 +424,25 @@ footer .container {
   max-width: 1280px;
 }
 
+/* Contact card that should size to content and remain square */
+.contact-box {
+  width: max-content;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  align-self: start;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+@media (max-width: 640px) {
+  .contact-box {
+    width: 100%;
+    aspect-ratio: auto;
+  }
+}
+
 footer h4 {
   margin-bottom: 10px;
   font-size: 1rem;
@@ -407,6 +452,10 @@ footer p,
 footer a {
   color: var(--muted-foreground);
   font-size: 0.95rem;
+}
+
+footer .copyright {
+  text-align: center !important;
 }
 
 .social-link {

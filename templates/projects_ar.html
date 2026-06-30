@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}المشاريع - HelioKeeper{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <div class="container">
+        <span>المشاريع</span>
+        <h1>رحلتنا نحو الأداء القصوى</h1>
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container">
+        <div style="max-width:768px;margin:0 auto;text-align:center;margin-bottom:40px;">
+            <p style="font-size:1.125rem;color:var(--muted-foreground);line-height:1.75;margin-bottom:16px;">ننشر مشاريعنا المنجزة والمستمرة هنا. تابع رحلتنا بينما نساعد أنظمة الطاقة المتجددة على تحقيق الأداء القصوى.</p>
+        </div>
+
+        {% if projects %}
+        <div class="grid-2">
+            {% for project in projects %}
+            <div class="card-custom" style="padding:0;overflow:hidden;">
+                {% if project.image %}
+                <div style="aspect-ratio:16/10;overflow:hidden;">
+                    <img src="{{ project.image.url }}" alt="{{ project.title }}" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+                {% else %}
+                <div style="aspect-ratio:16/10;background:var(--gradient-warm);display:flex;align-items:center;justify-content:center;">
+                    <i class="fas fa-solar-panel" style="font-size:64px;color:var(--primary);"></i>
+                </div>
+                {% endif %}
+                <div style="padding:24px;">
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                        <h3 style="font-weight:700;margin:0;">{{ project.title }}</h3>
+                        {% if project.is_ongoing %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">
+                            <span style="display:inline-flex;height:6px;width:6px;border-radius:50%;background:var(--primary);"></span> قيد التنفيذ
+                        </span>
+                        {% else %}
+                        <span style="display:inline-flex;align-items:center;gap:6px;border-radius:9999px;background:rgba(212,175,55,0.1);color:var(--primary);padding:4px 12px;font-size:0.75rem;font-weight:600;">
+                            <span style="display:inline-flex;height:6px;width:6px;border-radius:50%;background:var(--primary);"></span> مكتمل
+                        </span>
+                        {% endif %}
+                    </div>
+                    <div style="margin-bottom:16px;">
+                        <span style="font-size:0.75rem;font-weight:600;color:var(--muted-foreground);text-transform:uppercase;letter-spacing:0.05em;">نظرة عامة</span>
+                        <p style="color:var(--foreground);margin-top:4px;line-height:1.6;">{{ project.overview }}</p>
+                    </div>
+                    <div>
+                        <span style="font-size:0.75rem;font-weight:600;color:var(--muted-foreground);text-transform:uppercase;letter-spacing:0.05em;">معلومات النظام المثبت</span>
+                        <p style="color:var(--foreground);margin-top:4px;line-height:1.6;">{{ project.installed_system_info }}</p>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div style="text-align:center;padding:64px 32px;">
+            <div style="display:inline-flex;height:80px;width:80px;align-items:center;justify-content:center;border-radius:50%;background:var(--gradient-warm);margin-bottom:16px;">
+                <i class="fas fa-folder-open" style="font-size:32px;color:var(--primary);"></i>
+            </div>
+            <p style="font-size:1.125rem;color:var(--muted-foreground);">لا توجد مشاريع متاحة بعد. ترقب التحديثات!</p>
+        </div>
+        {% endif %}
+    </div>
+</section>
+
+<section class="content-section">
+    <div class="container">
+        <div style="overflow:hidden;border-radius:24px;background:var(--gradient-sky);padding:64px 32px;text-align:center;box-shadow:var(--shadow-warm);">
+            <h2 style="font-size:2rem;font-weight:700;color:white;margin-bottom:32px;">هل تريد العمل معنا؟</h2>
+            <a href="{% url 'contact_ar' %}" class="btn-primary-custom"><i class="fas fa-envelope"></i> اتصل بنا</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
